@@ -159,6 +159,20 @@
   ],
   "rewrites": [
     {
+      "source": "/product.php",
+      "has": [
+        {
+          "type": "query",
+          "key": "id"
+        }
+      ],
+      "destination": "/api/redirect?kind=product"
+    },
+    {
+      "source": "/category/:slug",
+      "destination": "/api/redirect?kind=category&slug=:slug"
+    },
+    {
       "source": "/:section(journal|shop|support)/:rest*",
       "destination": "/api/page?section=:section&rest=:rest*"
     }
