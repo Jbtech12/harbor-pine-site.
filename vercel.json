@@ -2,8 +2,148 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "redirects": [
     {
+      "source": "/blog/:year(\\d{4})/:month(\\d{2})/:day(\\d{2})/maple-glove-guide-39.html",
+      "destination": "/journal",
+      "permanent": true
+    },
+    {
+      "source": "/blog/:year(\\d{4})/:month(\\d{2})/:day(\\d{2})/maple-walker-care-18.html",
+      "destination": "/journal",
+      "permanent": true
+    },
+    {
+      "source": "/blog/:year(\\d{4})/:month(\\d{2})/:day(\\d{2})/frost-clog-guide-22.html",
+      "destination": "/journal",
+      "permanent": true
+    },
+    {
+      "source": "/blog/:year(\\d{4})/:month(\\d{2})/:day(\\d{2})/summit-walker-tips-55.html",
+      "destination": "/journal",
+      "permanent": true
+    },
+    {
+      "source": "/blog/:year(\\d{4})/:month(\\d{2})/:day(\\d{2})/maple-mule-review-18.html",
+      "destination": "/journal",
+      "permanent": true
+    },
+    {
+      "source": "/blog/:year(\\d{4})/:month(\\d{2})/:day(\\d{2})/classic-bottle-guide-99.html",
+      "destination": "/journal",
+      "permanent": true
+    },
+    {
+      "source": "/blog/:year(\\d{4})/:month(\\d{2})/:day(\\d{2})/heavy-mule-notes-15.html",
+      "destination": "/journal",
+      "permanent": true
+    },
+    {
+      "source": "/blog/:year(\\d{4})/:month(\\d{2})/:day(\\d{2})/light-scarf-guide-69.html",
+      "destination": "/journal",
+      "permanent": true
+    },
+    {
+      "source": "/blog/:year(\\d{4})/:month(\\d{2})/:day(\\d{2})/alpine-sock-tips-12.html",
+      "destination": "/journal",
+      "permanent": true
+    },
+    {
+      "source": "/blog/:year(\\d{4})/:month(\\d{2})/:day(\\d{2})/meadow-sock-notes-10.html",
+      "destination": "/journal",
+      "permanent": true
+    },
+    {
+      "source": "/blog/:year(\\d{4})/:month(\\d{2})/:day(\\d{2})/bold-cap-notes-43.html",
+      "destination": "/journal",
+      "permanent": true
+    },
+    {
+      "source": "/blog/:year(\\d{4})/:month(\\d{2})/:day(\\d{2})/trail-runner-notes-49.html",
+      "destination": "/journal",
+      "permanent": true
+    },
+    {
+      "source": "/blog/:year(\\d{4})/:month(\\d{2})/:day(\\d{2})/harbor-clog-story-44.html",
+      "destination": "/journal",
+      "permanent": true
+    },
+    {
+      "source": "/blog/:year(\\d{4})/:month(\\d{2})/:day(\\d{2})/heavy-boot-story-22.html",
+      "destination": "/journal",
+      "permanent": true
+    },
+    {
+      "source": "/blog/:year(\\d{4})/:month(\\d{2})/:day(\\d{2})/maple-sneaker-story-49.html",
+      "destination": "/journal",
+      "permanent": true
+    },
+    {
+      "source": "/blog/:year(\\d{4})/:month(\\d{2})/:day(\\d{2})/frost-jacket-care-74.html",
+      "destination": "/journal",
+      "permanent": true
+    },
+    {
+      "source": "/blog/:year(\\d{4})/:month(\\d{2})/:day(\\d{2})/bold-bottle-review-56.html",
+      "destination": "/journal",
+      "permanent": true
+    },
+    {
+      "source": "/blog/:year(\\d{4})/:month(\\d{2})/:day(\\d{2})/ember-belt-review-66.html",
+      "destination": "/journal",
+      "permanent": true
+    },
+    {
+      "source": "/blog/:year(\\d{4})/:month(\\d{2})/:day(\\d{2})/ember-clog-tips-38.html",
+      "destination": "/journal",
+      "permanent": true
+    },
+    {
+      "source": "/blog/:year(\\d{4})/:month(\\d{2})/:day(\\d{2})/alpine-runner-notes-48.html",
+      "destination": "/journal",
+      "permanent": true
+    },
+    {
       "source": "/blog/:year(\\d{4})/:month(\\d{2})/:day(\\d{2})/:slug.html",
       "destination": "/journal/:slug",
+      "permanent": true
+    },
+    {
+      "source": "/help/shipping-info.html",
+      "destination": "/support/delivery",
+      "permanent": true
+    },
+    {
+      "source": "/help/returns-policy.html",
+      "destination": "/support/returns",
+      "permanent": true
+    },
+    {
+      "source": "/help/about-us.html",
+      "destination": "/support/about",
+      "permanent": true
+    },
+    {
+      "source": "/help/my-account-help.html",
+      "destination": "/support/account",
+      "permanent": true
+    },
+    {
+      "source": "/help/store-locator.html",
+      "destination": "/support/find-a-store",
+      "permanent": true
+    },
+    {
+      "source": "/help/bulk-orders.html",
+      "destination": "/support/business-orders",
+      "permanent": true
+    },
+    {
+      "source": "/help/loyalty.html",
+      "destination": "/support/rewards",
+      "permanent": true
+    },
+    {
+      "source": "/help/gift-wrap.html",
+      "destination": "/support/gift-options",
       "permanent": true
     },
     {
@@ -18,6 +158,20 @@
     }
   ],
   "rewrites": [
+    {
+      "source": "/product",
+      "has": [
+        {
+          "type": "query",
+          "key": "id"
+        }
+      ],
+      "destination": "/api/redirect?kind=product"
+    },
+    {
+      "source": "/category/:slug",
+      "destination": "/api/redirect?kind=category&slug=:slug"
+    },
     {
       "source": "/:section(journal|shop|support)/:rest*",
       "destination": "/api/page?section=:section&rest=:rest*"
