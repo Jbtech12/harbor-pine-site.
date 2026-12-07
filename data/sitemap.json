@@ -1,0 +1,5684 @@
+{
+ "site": "Harbor & Pine",
+ "pages": [
+  {
+   "path": "/",
+   "title": "Home",
+   "type": "home"
+  },
+  {
+   "path": "/shop",
+   "title": "Shop",
+   "type": "section"
+  },
+  {
+   "path": "/journal",
+   "title": "Journal",
+   "type": "section"
+  },
+  {
+   "path": "/support",
+   "title": "Support",
+   "type": "section"
+  },
+  {
+   "path": "/shop/mens-shoes",
+   "title": "Mens Shoes",
+   "type": "category"
+  },
+  {
+   "path": "/shop/womens-shoes",
+   "title": "Womens Shoes",
+   "type": "category"
+  },
+  {
+   "path": "/shop/kids-shoes",
+   "title": "Kids Shoes",
+   "type": "category"
+  },
+  {
+   "path": "/shop/running",
+   "title": "Running",
+   "type": "category"
+  },
+  {
+   "path": "/shop/boots",
+   "title": "Boots",
+   "type": "category"
+  },
+  {
+   "path": "/shop/sandals",
+   "title": "Sandals",
+   "type": "category"
+  },
+  {
+   "path": "/shop/bags",
+   "title": "Bags",
+   "type": "category"
+  },
+  {
+   "path": "/shop/backpacks",
+   "title": "Backpacks",
+   "type": "category"
+  },
+  {
+   "path": "/shop/socks",
+   "title": "Socks",
+   "type": "category"
+  },
+  {
+   "path": "/shop/accessories",
+   "title": "Accessories",
+   "type": "category"
+  },
+  {
+   "path": "/shop/sale",
+   "title": "Sale",
+   "type": "category"
+  },
+  {
+   "path": "/shop/gift-cards",
+   "title": "Gift Cards",
+   "type": "category"
+  },
+  {
+   "path": "/shop/backpacks/cedar-mule-1001",
+   "title": "Cedar Mule 1001",
+   "type": "product",
+   "legacy_id": 1001
+  },
+  {
+   "path": "/shop/accessories/cedar-sneaker-1002",
+   "title": "Cedar Sneaker 1002",
+   "type": "product",
+   "legacy_id": 1002
+  },
+  {
+   "path": "/shop/socks/quiet-tote-1003",
+   "title": "Quiet Tote 1003",
+   "type": "product",
+   "legacy_id": 1003
+  },
+  {
+   "path": "/shop/womens-shoes/maple-tote-1004",
+   "title": "Maple Tote 1004",
+   "type": "product",
+   "legacy_id": 1004
+  },
+  {
+   "path": "/shop/kids-shoes/cedar-cap-1005",
+   "title": "Cedar Cap 1005",
+   "type": "product",
+   "legacy_id": 1005
+  },
+  {
+   "path": "/shop/sale/urban-mule-1006",
+   "title": "Urban Mule 1006",
+   "type": "product",
+   "legacy_id": 1006
+  },
+  {
+   "path": "/shop/backpacks/swift-wallet-1007",
+   "title": "Swift Wallet 1007",
+   "type": "product",
+   "legacy_id": 1007
+  },
+  {
+   "path": "/shop/socks/heavy-runner-1008",
+   "title": "Heavy Runner 1008",
+   "type": "product",
+   "legacy_id": 1008
+  },
+  {
+   "path": "/shop/mens-shoes/urban-walker-1009",
+   "title": "Urban Walker 1009",
+   "type": "product",
+   "legacy_id": 1009
+  },
+  {
+   "path": "/shop/accessories/quiet-sock-1010",
+   "title": "Quiet Sock 1010",
+   "type": "product",
+   "legacy_id": 1010
+  },
+  {
+   "path": "/shop/sandals/trail-jacket-1011",
+   "title": "Trail Jacket 1011",
+   "type": "product",
+   "legacy_id": 1011
+  },
+  {
+   "path": "/shop/running/cedar-clog-1012",
+   "title": "Cedar Clog 1012",
+   "type": "product",
+   "legacy_id": 1012
+  },
+  {
+   "path": "/shop/sale/ember-sock-1013",
+   "title": "Ember Sock 1013",
+   "type": "product",
+   "legacy_id": 1013
+  },
+  {
+   "path": "/shop/mens-shoes/alpine-vest-1014",
+   "title": "Alpine Vest 1014",
+   "type": "product",
+   "legacy_id": 1014
+  },
+  {
+   "path": "/shop/sale/urban-jacket-1015",
+   "title": "Urban Jacket 1015",
+   "type": "product",
+   "legacy_id": 1015
+  },
+  {
+   "path": "/shop/socks/coastal-bottle-1016",
+   "title": "Coastal Bottle 1016",
+   "type": "product",
+   "legacy_id": 1016
+  },
+  {
+   "path": "/shop/sandals/urban-belt-1017",
+   "title": "Urban Belt 1017",
+   "type": "product",
+   "legacy_id": 1017
+  },
+  {
+   "path": "/shop/boots/bold-sneaker-1018",
+   "title": "Bold Sneaker 1018",
+   "type": "product",
+   "legacy_id": 1018
+  },
+  {
+   "path": "/shop/accessories/trail-loafer-1019",
+   "title": "Trail Loafer 1019",
+   "type": "product",
+   "legacy_id": 1019
+  },
+  {
+   "path": "/shop/womens-shoes/classic-wallet-1020",
+   "title": "Classic Wallet 1020",
+   "type": "product",
+   "legacy_id": 1020
+  },
+  {
+   "path": "/shop/womens-shoes/alpine-wallet-1021",
+   "title": "Alpine Wallet 1021",
+   "type": "product",
+   "legacy_id": 1021
+  },
+  {
+   "path": "/shop/running/trail-runner-1022",
+   "title": "Trail Runner 1022",
+   "type": "product",
+   "legacy_id": 1022
+  },
+  {
+   "path": "/shop/backpacks/quiet-walker-1023",
+   "title": "Quiet Walker 1023",
+   "type": "product",
+   "legacy_id": 1023
+  },
+  {
+   "path": "/shop/bags/river-wallet-1024",
+   "title": "River Wallet 1024",
+   "type": "product",
+   "legacy_id": 1024
+  },
+  {
+   "path": "/shop/sale/urban-clog-1025",
+   "title": "Urban Clog 1025",
+   "type": "product",
+   "legacy_id": 1025
+  },
+  {
+   "path": "/shop/sandals/quiet-belt-1026",
+   "title": "Quiet Belt 1026",
+   "type": "product",
+   "legacy_id": 1026
+  },
+  {
+   "path": "/shop/sandals/urban-cap-1027",
+   "title": "Urban Cap 1027",
+   "type": "product",
+   "legacy_id": 1027
+  },
+  {
+   "path": "/shop/womens-shoes/trail-bottle-1028",
+   "title": "Trail Bottle 1028",
+   "type": "product",
+   "legacy_id": 1028
+  },
+  {
+   "path": "/shop/womens-shoes/light-sock-1029",
+   "title": "Light Sock 1029",
+   "type": "product",
+   "legacy_id": 1029
+  },
+  {
+   "path": "/shop/backpacks/trail-walker-1030",
+   "title": "Trail Walker 1030",
+   "type": "product",
+   "legacy_id": 1030
+  },
+  {
+   "path": "/shop/sale/maple-tote-1031",
+   "title": "Maple Tote 1031",
+   "type": "product",
+   "legacy_id": 1031
+  },
+  {
+   "path": "/shop/backpacks/frost-pack-1032",
+   "title": "Frost Pack 1032",
+   "type": "product",
+   "legacy_id": 1032
+  },
+  {
+   "path": "/shop/kids-shoes/ember-pack-1033",
+   "title": "Ember Pack 1033",
+   "type": "product",
+   "legacy_id": 1033
+  },
+  {
+   "path": "/shop/womens-shoes/harbor-wallet-1034",
+   "title": "Harbor Wallet 1034",
+   "type": "product",
+   "legacy_id": 1034
+  },
+  {
+   "path": "/shop/running/river-bottle-1035",
+   "title": "River Bottle 1035",
+   "type": "product",
+   "legacy_id": 1035
+  },
+  {
+   "path": "/shop/accessories/trail-belt-1036",
+   "title": "Trail Belt 1036",
+   "type": "product",
+   "legacy_id": 1036
+  },
+  {
+   "path": "/shop/running/alpine-runner-1037",
+   "title": "Alpine Runner 1037",
+   "type": "product",
+   "legacy_id": 1037
+  },
+  {
+   "path": "/shop/accessories/heavy-wallet-1038",
+   "title": "Heavy Wallet 1038",
+   "type": "product",
+   "legacy_id": 1038
+  },
+  {
+   "path": "/shop/kids-shoes/classic-walker-1039",
+   "title": "Classic Walker 1039",
+   "type": "product",
+   "legacy_id": 1039
+  },
+  {
+   "path": "/shop/boots/quiet-jacket-1040",
+   "title": "Quiet Jacket 1040",
+   "type": "product",
+   "legacy_id": 1040
+  },
+  {
+   "path": "/shop/boots/trail-scarf-1041",
+   "title": "Trail Scarf 1041",
+   "type": "product",
+   "legacy_id": 1041
+  },
+  {
+   "path": "/shop/womens-shoes/river-loafer-1042",
+   "title": "River Loafer 1042",
+   "type": "product",
+   "legacy_id": 1042
+  },
+  {
+   "path": "/shop/accessories/urban-pack-1043",
+   "title": "Urban Pack 1043",
+   "type": "product",
+   "legacy_id": 1043
+  },
+  {
+   "path": "/shop/accessories/bold-runner-1044",
+   "title": "Bold Runner 1044",
+   "type": "product",
+   "legacy_id": 1044
+  },
+  {
+   "path": "/shop/accessories/meadow-glove-1045",
+   "title": "Meadow Glove 1045",
+   "type": "product",
+   "legacy_id": 1045
+  },
+  {
+   "path": "/shop/accessories/cedar-sandal-1046",
+   "title": "Cedar Sandal 1046",
+   "type": "product",
+   "legacy_id": 1046
+  },
+  {
+   "path": "/shop/kids-shoes/maple-clog-1047",
+   "title": "Maple Clog 1047",
+   "type": "product",
+   "legacy_id": 1047
+  },
+  {
+   "path": "/shop/sale/river-tote-1048",
+   "title": "River Tote 1048",
+   "type": "product",
+   "legacy_id": 1048
+  },
+  {
+   "path": "/shop/running/light-cap-1049",
+   "title": "Light Cap 1049",
+   "type": "product",
+   "legacy_id": 1049
+  },
+  {
+   "path": "/shop/kids-shoes/bold-pack-1050",
+   "title": "Bold Pack 1050",
+   "type": "product",
+   "legacy_id": 1050
+  },
+  {
+   "path": "/shop/sale/frost-pack-1051",
+   "title": "Frost Pack 1051",
+   "type": "product",
+   "legacy_id": 1051
+  },
+  {
+   "path": "/shop/accessories/river-vest-1052",
+   "title": "River Vest 1052",
+   "type": "product",
+   "legacy_id": 1052
+  },
+  {
+   "path": "/shop/mens-shoes/urban-bottle-1053",
+   "title": "Urban Bottle 1053",
+   "type": "product",
+   "legacy_id": 1053
+  },
+  {
+   "path": "/shop/mens-shoes/classic-boot-1054",
+   "title": "Classic Boot 1054",
+   "type": "product",
+   "legacy_id": 1054
+  },
+  {
+   "path": "/shop/running/ember-belt-1055",
+   "title": "Ember Belt 1055",
+   "type": "product",
+   "legacy_id": 1055
+  },
+  {
+   "path": "/shop/bags/river-belt-1056",
+   "title": "River Belt 1056",
+   "type": "product",
+   "legacy_id": 1056
+  },
+  {
+   "path": "/shop/socks/maple-cap-1057",
+   "title": "Maple Cap 1057",
+   "type": "product",
+   "legacy_id": 1057
+  },
+  {
+   "path": "/shop/kids-shoes/heavy-loafer-1058",
+   "title": "Heavy Loafer 1058",
+   "type": "product",
+   "legacy_id": 1058
+  },
+  {
+   "path": "/shop/socks/bold-vest-1059",
+   "title": "Bold Vest 1059",
+   "type": "product",
+   "legacy_id": 1059
+  },
+  {
+   "path": "/shop/running/urban-belt-1060",
+   "title": "Urban Belt 1060",
+   "type": "product",
+   "legacy_id": 1060
+  },
+  {
+   "path": "/shop/womens-shoes/quiet-runner-1061",
+   "title": "Quiet Runner 1061",
+   "type": "product",
+   "legacy_id": 1061
+  },
+  {
+   "path": "/shop/backpacks/coastal-bottle-1062",
+   "title": "Coastal Bottle 1062",
+   "type": "product",
+   "legacy_id": 1062
+  },
+  {
+   "path": "/shop/mens-shoes/bold-walker-1063",
+   "title": "Bold Walker 1063",
+   "type": "product",
+   "legacy_id": 1063
+  },
+  {
+   "path": "/shop/sandals/heavy-cap-1064",
+   "title": "Heavy Cap 1064",
+   "type": "product",
+   "legacy_id": 1064
+  },
+  {
+   "path": "/shop/kids-shoes/ember-clog-1065",
+   "title": "Ember Clog 1065",
+   "type": "product",
+   "legacy_id": 1065
+  },
+  {
+   "path": "/shop/kids-shoes/urban-glove-1066",
+   "title": "Urban Glove 1066",
+   "type": "product",
+   "legacy_id": 1066
+  },
+  {
+   "path": "/shop/sale/cedar-scarf-1067",
+   "title": "Cedar Scarf 1067",
+   "type": "product",
+   "legacy_id": 1067
+  },
+  {
+   "path": "/shop/kids-shoes/ember-clog-1068",
+   "title": "Ember Clog 1068",
+   "type": "product",
+   "legacy_id": 1068
+  },
+  {
+   "path": "/shop/backpacks/swift-runner-1069",
+   "title": "Swift Runner 1069",
+   "type": "product",
+   "legacy_id": 1069
+  },
+  {
+   "path": "/shop/mens-shoes/meadow-cap-1070",
+   "title": "Meadow Cap 1070",
+   "type": "product",
+   "legacy_id": 1070
+  },
+  {
+   "path": "/shop/backpacks/trail-loafer-1071",
+   "title": "Trail Loafer 1071",
+   "type": "product",
+   "legacy_id": 1071
+  },
+  {
+   "path": "/shop/sandals/urban-cap-1072",
+   "title": "Urban Cap 1072",
+   "type": "product",
+   "legacy_id": 1072
+  },
+  {
+   "path": "/shop/womens-shoes/light-loafer-1073",
+   "title": "Light Loafer 1073",
+   "type": "product",
+   "legacy_id": 1073
+  },
+  {
+   "path": "/shop/sandals/cedar-mule-1074",
+   "title": "Cedar Mule 1074",
+   "type": "product",
+   "legacy_id": 1074
+  },
+  {
+   "path": "/shop/sandals/swift-sandal-1075",
+   "title": "Swift Sandal 1075",
+   "type": "product",
+   "legacy_id": 1075
+  },
+  {
+   "path": "/shop/sale/meadow-loafer-1076",
+   "title": "Meadow Loafer 1076",
+   "type": "product",
+   "legacy_id": 1076
+  },
+  {
+   "path": "/shop/bags/maple-loafer-1077",
+   "title": "Maple Loafer 1077",
+   "type": "product",
+   "legacy_id": 1077
+  },
+  {
+   "path": "/shop/accessories/trail-vest-1078",
+   "title": "Trail Vest 1078",
+   "type": "product",
+   "legacy_id": 1078
+  },
+  {
+   "path": "/shop/bags/trail-wallet-1079",
+   "title": "Trail Wallet 1079",
+   "type": "product",
+   "legacy_id": 1079
+  },
+  {
+   "path": "/shop/womens-shoes/trail-loafer-1080",
+   "title": "Trail Loafer 1080",
+   "type": "product",
+   "legacy_id": 1080
+  },
+  {
+   "path": "/shop/boots/urban-boot-1081",
+   "title": "Urban Boot 1081",
+   "type": "product",
+   "legacy_id": 1081
+  },
+  {
+   "path": "/shop/bags/harbor-scarf-1082",
+   "title": "Harbor Scarf 1082",
+   "type": "product",
+   "legacy_id": 1082
+  },
+  {
+   "path": "/shop/backpacks/cedar-jacket-1083",
+   "title": "Cedar Jacket 1083",
+   "type": "product",
+   "legacy_id": 1083
+  },
+  {
+   "path": "/shop/socks/frost-loafer-1084",
+   "title": "Frost Loafer 1084",
+   "type": "product",
+   "legacy_id": 1084
+  },
+  {
+   "path": "/shop/boots/ember-runner-1085",
+   "title": "Ember Runner 1085",
+   "type": "product",
+   "legacy_id": 1085
+  },
+  {
+   "path": "/shop/mens-shoes/urban-vest-1086",
+   "title": "Urban Vest 1086",
+   "type": "product",
+   "legacy_id": 1086
+  },
+  {
+   "path": "/shop/backpacks/bold-boot-1087",
+   "title": "Bold Boot 1087",
+   "type": "product",
+   "legacy_id": 1087
+  },
+  {
+   "path": "/shop/mens-shoes/maple-belt-1088",
+   "title": "Maple Belt 1088",
+   "type": "product",
+   "legacy_id": 1088
+  },
+  {
+   "path": "/shop/kids-shoes/meadow-cap-1089",
+   "title": "Meadow Cap 1089",
+   "type": "product",
+   "legacy_id": 1089
+  },
+  {
+   "path": "/shop/kids-shoes/quiet-sneaker-1090",
+   "title": "Quiet Sneaker 1090",
+   "type": "product",
+   "legacy_id": 1090
+  },
+  {
+   "path": "/shop/backpacks/summit-jacket-1091",
+   "title": "Summit Jacket 1091",
+   "type": "product",
+   "legacy_id": 1091
+  },
+  {
+   "path": "/shop/bags/bold-scarf-1092",
+   "title": "Bold Scarf 1092",
+   "type": "product",
+   "legacy_id": 1092
+  },
+  {
+   "path": "/shop/sale/coastal-pack-1093",
+   "title": "Coastal Pack 1093",
+   "type": "product",
+   "legacy_id": 1093
+  },
+  {
+   "path": "/shop/running/harbor-pack-1094",
+   "title": "Harbor Pack 1094",
+   "type": "product",
+   "legacy_id": 1094
+  },
+  {
+   "path": "/shop/accessories/river-sock-1095",
+   "title": "River Sock 1095",
+   "type": "product",
+   "legacy_id": 1095
+  },
+  {
+   "path": "/shop/kids-shoes/summit-pack-1096",
+   "title": "Summit Pack 1096",
+   "type": "product",
+   "legacy_id": 1096
+  },
+  {
+   "path": "/shop/sandals/light-vest-1097",
+   "title": "Light Vest 1097",
+   "type": "product",
+   "legacy_id": 1097
+  },
+  {
+   "path": "/shop/boots/swift-loafer-1098",
+   "title": "Swift Loafer 1098",
+   "type": "product",
+   "legacy_id": 1098
+  },
+  {
+   "path": "/shop/backpacks/heavy-boot-1099",
+   "title": "Heavy Boot 1099",
+   "type": "product",
+   "legacy_id": 1099
+  },
+  {
+   "path": "/shop/running/maple-belt-1100",
+   "title": "Maple Belt 1100",
+   "type": "product",
+   "legacy_id": 1100
+  },
+  {
+   "path": "/shop/sale/harbor-wallet-1101",
+   "title": "Harbor Wallet 1101",
+   "type": "product",
+   "legacy_id": 1101
+  },
+  {
+   "path": "/shop/sale/ember-vest-1102",
+   "title": "Ember Vest 1102",
+   "type": "product",
+   "legacy_id": 1102
+  },
+  {
+   "path": "/shop/sandals/summit-jacket-1103",
+   "title": "Summit Jacket 1103",
+   "type": "product",
+   "legacy_id": 1103
+  },
+  {
+   "path": "/shop/boots/urban-walker-1104",
+   "title": "Urban Walker 1104",
+   "type": "product",
+   "legacy_id": 1104
+  },
+  {
+   "path": "/shop/accessories/swift-belt-1105",
+   "title": "Swift Belt 1105",
+   "type": "product",
+   "legacy_id": 1105
+  },
+  {
+   "path": "/shop/sale/meadow-cap-1106",
+   "title": "Meadow Cap 1106",
+   "type": "product",
+   "legacy_id": 1106
+  },
+  {
+   "path": "/shop/bags/trail-sandal-1107",
+   "title": "Trail Sandal 1107",
+   "type": "product",
+   "legacy_id": 1107
+  },
+  {
+   "path": "/shop/mens-shoes/cedar-pack-1108",
+   "title": "Cedar Pack 1108",
+   "type": "product",
+   "legacy_id": 1108
+  },
+  {
+   "path": "/shop/kids-shoes/coastal-sock-1109",
+   "title": "Coastal Sock 1109",
+   "type": "product",
+   "legacy_id": 1109
+  },
+  {
+   "path": "/shop/backpacks/swift-boot-1110",
+   "title": "Swift Boot 1110",
+   "type": "product",
+   "legacy_id": 1110
+  },
+  {
+   "path": "/shop/sale/classic-mule-1111",
+   "title": "Classic Mule 1111",
+   "type": "product",
+   "legacy_id": 1111
+  },
+  {
+   "path": "/shop/sale/meadow-loafer-1112",
+   "title": "Meadow Loafer 1112",
+   "type": "product",
+   "legacy_id": 1112
+  },
+  {
+   "path": "/shop/backpacks/quiet-pack-1113",
+   "title": "Quiet Pack 1113",
+   "type": "product",
+   "legacy_id": 1113
+  },
+  {
+   "path": "/shop/mens-shoes/coastal-tote-1114",
+   "title": "Coastal Tote 1114",
+   "type": "product",
+   "legacy_id": 1114
+  },
+  {
+   "path": "/shop/mens-shoes/maple-mule-1115",
+   "title": "Maple Mule 1115",
+   "type": "product",
+   "legacy_id": 1115
+  },
+  {
+   "path": "/shop/boots/heavy-sock-1116",
+   "title": "Heavy Sock 1116",
+   "type": "product",
+   "legacy_id": 1116
+  },
+  {
+   "path": "/shop/socks/meadow-mule-1117",
+   "title": "Meadow Mule 1117",
+   "type": "product",
+   "legacy_id": 1117
+  },
+  {
+   "path": "/shop/bags/ember-tote-1118",
+   "title": "Ember Tote 1118",
+   "type": "product",
+   "legacy_id": 1118
+  },
+  {
+   "path": "/shop/bags/bold-loafer-1119",
+   "title": "Bold Loafer 1119",
+   "type": "product",
+   "legacy_id": 1119
+  },
+  {
+   "path": "/shop/backpacks/river-sandal-1120",
+   "title": "River Sandal 1120",
+   "type": "product",
+   "legacy_id": 1120
+  },
+  {
+   "path": "/shop/sale/cedar-pack-1121",
+   "title": "Cedar Pack 1121",
+   "type": "product",
+   "legacy_id": 1121
+  },
+  {
+   "path": "/shop/socks/trail-wallet-1122",
+   "title": "Trail Wallet 1122",
+   "type": "product",
+   "legacy_id": 1122
+  },
+  {
+   "path": "/shop/backpacks/ember-scarf-1123",
+   "title": "Ember Scarf 1123",
+   "type": "product",
+   "legacy_id": 1123
+  },
+  {
+   "path": "/shop/womens-shoes/summit-pack-1124",
+   "title": "Summit Pack 1124",
+   "type": "product",
+   "legacy_id": 1124
+  },
+  {
+   "path": "/shop/running/classic-pack-1125",
+   "title": "Classic Pack 1125",
+   "type": "product",
+   "legacy_id": 1125
+  },
+  {
+   "path": "/shop/boots/river-loafer-1126",
+   "title": "River Loafer 1126",
+   "type": "product",
+   "legacy_id": 1126
+  },
+  {
+   "path": "/shop/boots/frost-scarf-1127",
+   "title": "Frost Scarf 1127",
+   "type": "product",
+   "legacy_id": 1127
+  },
+  {
+   "path": "/shop/socks/trail-glove-1128",
+   "title": "Trail Glove 1128",
+   "type": "product",
+   "legacy_id": 1128
+  },
+  {
+   "path": "/shop/backpacks/urban-walker-1129",
+   "title": "Urban Walker 1129",
+   "type": "product",
+   "legacy_id": 1129
+  },
+  {
+   "path": "/shop/bags/summit-mule-1130",
+   "title": "Summit Mule 1130",
+   "type": "product",
+   "legacy_id": 1130
+  },
+  {
+   "path": "/shop/mens-shoes/coastal-vest-1131",
+   "title": "Coastal Vest 1131",
+   "type": "product",
+   "legacy_id": 1131
+  },
+  {
+   "path": "/shop/bags/quiet-loafer-1132",
+   "title": "Quiet Loafer 1132",
+   "type": "product",
+   "legacy_id": 1132
+  },
+  {
+   "path": "/shop/socks/swift-tote-1133",
+   "title": "Swift Tote 1133",
+   "type": "product",
+   "legacy_id": 1133
+  },
+  {
+   "path": "/shop/backpacks/summit-sandal-1134",
+   "title": "Summit Sandal 1134",
+   "type": "product",
+   "legacy_id": 1134
+  },
+  {
+   "path": "/shop/socks/light-sneaker-1135",
+   "title": "Light Sneaker 1135",
+   "type": "product",
+   "legacy_id": 1135
+  },
+  {
+   "path": "/shop/accessories/cedar-vest-1136",
+   "title": "Cedar Vest 1136",
+   "type": "product",
+   "legacy_id": 1136
+  },
+  {
+   "path": "/shop/backpacks/urban-sock-1137",
+   "title": "Urban Sock 1137",
+   "type": "product",
+   "legacy_id": 1137
+  },
+  {
+   "path": "/shop/boots/ember-mule-1138",
+   "title": "Ember Mule 1138",
+   "type": "product",
+   "legacy_id": 1138
+  },
+  {
+   "path": "/shop/socks/frost-tote-1139",
+   "title": "Frost Tote 1139",
+   "type": "product",
+   "legacy_id": 1139
+  },
+  {
+   "path": "/shop/boots/ember-mule-1140",
+   "title": "Ember Mule 1140",
+   "type": "product",
+   "legacy_id": 1140
+  },
+  {
+   "path": "/shop/accessories/alpine-wallet-1141",
+   "title": "Alpine Wallet 1141",
+   "type": "product",
+   "legacy_id": 1141
+  },
+  {
+   "path": "/shop/kids-shoes/quiet-cap-1142",
+   "title": "Quiet Cap 1142",
+   "type": "product",
+   "legacy_id": 1142
+  },
+  {
+   "path": "/shop/boots/frost-sneaker-1143",
+   "title": "Frost Sneaker 1143",
+   "type": "product",
+   "legacy_id": 1143
+  },
+  {
+   "path": "/shop/bags/maple-pack-1144",
+   "title": "Maple Pack 1144",
+   "type": "product",
+   "legacy_id": 1144
+  },
+  {
+   "path": "/shop/socks/frost-boot-1145",
+   "title": "Frost Boot 1145",
+   "type": "product",
+   "legacy_id": 1145
+  },
+  {
+   "path": "/shop/mens-shoes/trail-wallet-1146",
+   "title": "Trail Wallet 1146",
+   "type": "product",
+   "legacy_id": 1146
+  },
+  {
+   "path": "/shop/socks/frost-walker-1147",
+   "title": "Frost Walker 1147",
+   "type": "product",
+   "legacy_id": 1147
+  },
+  {
+   "path": "/shop/accessories/river-mule-1148",
+   "title": "River Mule 1148",
+   "type": "product",
+   "legacy_id": 1148
+  },
+  {
+   "path": "/shop/womens-shoes/classic-vest-1149",
+   "title": "Classic Vest 1149",
+   "type": "product",
+   "legacy_id": 1149
+  },
+  {
+   "path": "/shop/socks/heavy-loafer-1150",
+   "title": "Heavy Loafer 1150",
+   "type": "product",
+   "legacy_id": 1150
+  },
+  {
+   "path": "/shop/bags/cedar-bottle-1151",
+   "title": "Cedar Bottle 1151",
+   "type": "product",
+   "legacy_id": 1151
+  },
+  {
+   "path": "/shop/backpacks/coastal-sock-1152",
+   "title": "Coastal Sock 1152",
+   "type": "product",
+   "legacy_id": 1152
+  },
+  {
+   "path": "/shop/sandals/maple-sandal-1153",
+   "title": "Maple Sandal 1153",
+   "type": "product",
+   "legacy_id": 1153
+  },
+  {
+   "path": "/shop/socks/harbor-vest-1154",
+   "title": "Harbor Vest 1154",
+   "type": "product",
+   "legacy_id": 1154
+  },
+  {
+   "path": "/shop/running/summit-boot-1155",
+   "title": "Summit Boot 1155",
+   "type": "product",
+   "legacy_id": 1155
+  },
+  {
+   "path": "/shop/boots/harbor-runner-1156",
+   "title": "Harbor Runner 1156",
+   "type": "product",
+   "legacy_id": 1156
+  },
+  {
+   "path": "/shop/mens-shoes/light-runner-1157",
+   "title": "Light Runner 1157",
+   "type": "product",
+   "legacy_id": 1157
+  },
+  {
+   "path": "/shop/running/quiet-sandal-1158",
+   "title": "Quiet Sandal 1158",
+   "type": "product",
+   "legacy_id": 1158
+  },
+  {
+   "path": "/shop/sandals/trail-cap-1159",
+   "title": "Trail Cap 1159",
+   "type": "product",
+   "legacy_id": 1159
+  },
+  {
+   "path": "/shop/accessories/meadow-sock-1160",
+   "title": "Meadow Sock 1160",
+   "type": "product",
+   "legacy_id": 1160
+  },
+  {
+   "path": "/shop/backpacks/maple-boot-1161",
+   "title": "Maple Boot 1161",
+   "type": "product",
+   "legacy_id": 1161
+  },
+  {
+   "path": "/shop/accessories/classic-sneaker-1162",
+   "title": "Classic Sneaker 1162",
+   "type": "product",
+   "legacy_id": 1162
+  },
+  {
+   "path": "/shop/socks/coastal-pack-1163",
+   "title": "Coastal Pack 1163",
+   "type": "product",
+   "legacy_id": 1163
+  },
+  {
+   "path": "/shop/bags/harbor-runner-1164",
+   "title": "Harbor Runner 1164",
+   "type": "product",
+   "legacy_id": 1164
+  },
+  {
+   "path": "/shop/accessories/harbor-sneaker-1165",
+   "title": "Harbor Sneaker 1165",
+   "type": "product",
+   "legacy_id": 1165
+  },
+  {
+   "path": "/shop/running/heavy-mule-1166",
+   "title": "Heavy Mule 1166",
+   "type": "product",
+   "legacy_id": 1166
+  },
+  {
+   "path": "/shop/socks/frost-pack-1167",
+   "title": "Frost Pack 1167",
+   "type": "product",
+   "legacy_id": 1167
+  },
+  {
+   "path": "/shop/accessories/quiet-mule-1168",
+   "title": "Quiet Mule 1168",
+   "type": "product",
+   "legacy_id": 1168
+  },
+  {
+   "path": "/shop/sale/light-sock-1169",
+   "title": "Light Sock 1169",
+   "type": "product",
+   "legacy_id": 1169
+  },
+  {
+   "path": "/shop/sandals/meadow-tote-1170",
+   "title": "Meadow Tote 1170",
+   "type": "product",
+   "legacy_id": 1170
+  },
+  {
+   "path": "/shop/running/summit-pack-1171",
+   "title": "Summit Pack 1171",
+   "type": "product",
+   "legacy_id": 1171
+  },
+  {
+   "path": "/shop/kids-shoes/quiet-boot-1172",
+   "title": "Quiet Boot 1172",
+   "type": "product",
+   "legacy_id": 1172
+  },
+  {
+   "path": "/shop/womens-shoes/bold-sandal-1173",
+   "title": "Bold Sandal 1173",
+   "type": "product",
+   "legacy_id": 1173
+  },
+  {
+   "path": "/shop/womens-shoes/coastal-wallet-1174",
+   "title": "Coastal Wallet 1174",
+   "type": "product",
+   "legacy_id": 1174
+  },
+  {
+   "path": "/shop/socks/harbor-bottle-1175",
+   "title": "Harbor Bottle 1175",
+   "type": "product",
+   "legacy_id": 1175
+  },
+  {
+   "path": "/shop/bags/light-pack-1176",
+   "title": "Light Pack 1176",
+   "type": "product",
+   "legacy_id": 1176
+  },
+  {
+   "path": "/shop/running/trail-boot-1177",
+   "title": "Trail Boot 1177",
+   "type": "product",
+   "legacy_id": 1177
+  },
+  {
+   "path": "/shop/womens-shoes/meadow-glove-1178",
+   "title": "Meadow Glove 1178",
+   "type": "product",
+   "legacy_id": 1178
+  },
+  {
+   "path": "/shop/socks/ember-scarf-1179",
+   "title": "Ember Scarf 1179",
+   "type": "product",
+   "legacy_id": 1179
+  },
+  {
+   "path": "/shop/backpacks/quiet-loafer-1180",
+   "title": "Quiet Loafer 1180",
+   "type": "product",
+   "legacy_id": 1180
+  },
+  {
+   "path": "/shop/mens-shoes/classic-runner-1181",
+   "title": "Classic Runner 1181",
+   "type": "product",
+   "legacy_id": 1181
+  },
+  {
+   "path": "/shop/accessories/frost-sneaker-1182",
+   "title": "Frost Sneaker 1182",
+   "type": "product",
+   "legacy_id": 1182
+  },
+  {
+   "path": "/shop/running/maple-sandal-1183",
+   "title": "Maple Sandal 1183",
+   "type": "product",
+   "legacy_id": 1183
+  },
+  {
+   "path": "/shop/running/heavy-boot-1184",
+   "title": "Heavy Boot 1184",
+   "type": "product",
+   "legacy_id": 1184
+  },
+  {
+   "path": "/shop/boots/heavy-tote-1185",
+   "title": "Heavy Tote 1185",
+   "type": "product",
+   "legacy_id": 1185
+  },
+  {
+   "path": "/shop/mens-shoes/classic-clog-1186",
+   "title": "Classic Clog 1186",
+   "type": "product",
+   "legacy_id": 1186
+  },
+  {
+   "path": "/shop/womens-shoes/light-jacket-1187",
+   "title": "Light Jacket 1187",
+   "type": "product",
+   "legacy_id": 1187
+  },
+  {
+   "path": "/shop/bags/classic-scarf-1188",
+   "title": "Classic Scarf 1188",
+   "type": "product",
+   "legacy_id": 1188
+  },
+  {
+   "path": "/shop/socks/cedar-bottle-1189",
+   "title": "Cedar Bottle 1189",
+   "type": "product",
+   "legacy_id": 1189
+  },
+  {
+   "path": "/shop/running/meadow-bottle-1190",
+   "title": "Meadow Bottle 1190",
+   "type": "product",
+   "legacy_id": 1190
+  },
+  {
+   "path": "/shop/sale/meadow-runner-1191",
+   "title": "Meadow Runner 1191",
+   "type": "product",
+   "legacy_id": 1191
+  },
+  {
+   "path": "/shop/kids-shoes/swift-pack-1192",
+   "title": "Swift Pack 1192",
+   "type": "product",
+   "legacy_id": 1192
+  },
+  {
+   "path": "/shop/sandals/harbor-jacket-1193",
+   "title": "Harbor Jacket 1193",
+   "type": "product",
+   "legacy_id": 1193
+  },
+  {
+   "path": "/shop/running/meadow-wallet-1194",
+   "title": "Meadow Wallet 1194",
+   "type": "product",
+   "legacy_id": 1194
+  },
+  {
+   "path": "/shop/socks/heavy-boot-1195",
+   "title": "Heavy Boot 1195",
+   "type": "product",
+   "legacy_id": 1195
+  },
+  {
+   "path": "/shop/womens-shoes/trail-scarf-1196",
+   "title": "Trail Scarf 1196",
+   "type": "product",
+   "legacy_id": 1196
+  },
+  {
+   "path": "/shop/accessories/river-clog-1197",
+   "title": "River Clog 1197",
+   "type": "product",
+   "legacy_id": 1197
+  },
+  {
+   "path": "/shop/accessories/quiet-sneaker-1198",
+   "title": "Quiet Sneaker 1198",
+   "type": "product",
+   "legacy_id": 1198
+  },
+  {
+   "path": "/shop/boots/summit-belt-1199",
+   "title": "Summit Belt 1199",
+   "type": "product",
+   "legacy_id": 1199
+  },
+  {
+   "path": "/shop/bags/classic-tote-1200",
+   "title": "Classic Tote 1200",
+   "type": "product",
+   "legacy_id": 1200
+  },
+  {
+   "path": "/shop/socks/light-scarf-1201",
+   "title": "Light Scarf 1201",
+   "type": "product",
+   "legacy_id": 1201
+  },
+  {
+   "path": "/shop/kids-shoes/meadow-bottle-1202",
+   "title": "Meadow Bottle 1202",
+   "type": "product",
+   "legacy_id": 1202
+  },
+  {
+   "path": "/shop/kids-shoes/river-pack-1203",
+   "title": "River Pack 1203",
+   "type": "product",
+   "legacy_id": 1203
+  },
+  {
+   "path": "/shop/boots/urban-scarf-1204",
+   "title": "Urban Scarf 1204",
+   "type": "product",
+   "legacy_id": 1204
+  },
+  {
+   "path": "/shop/mens-shoes/maple-boot-1205",
+   "title": "Maple Boot 1205",
+   "type": "product",
+   "legacy_id": 1205
+  },
+  {
+   "path": "/shop/running/meadow-walker-1206",
+   "title": "Meadow Walker 1206",
+   "type": "product",
+   "legacy_id": 1206
+  },
+  {
+   "path": "/shop/sandals/coastal-cap-1207",
+   "title": "Coastal Cap 1207",
+   "type": "product",
+   "legacy_id": 1207
+  },
+  {
+   "path": "/shop/accessories/quiet-wallet-1208",
+   "title": "Quiet Wallet 1208",
+   "type": "product",
+   "legacy_id": 1208
+  },
+  {
+   "path": "/shop/womens-shoes/heavy-mule-1209",
+   "title": "Heavy Mule 1209",
+   "type": "product",
+   "legacy_id": 1209
+  },
+  {
+   "path": "/shop/backpacks/river-sneaker-1210",
+   "title": "River Sneaker 1210",
+   "type": "product",
+   "legacy_id": 1210
+  },
+  {
+   "path": "/shop/bags/quiet-boot-1211",
+   "title": "Quiet Boot 1211",
+   "type": "product",
+   "legacy_id": 1211
+  },
+  {
+   "path": "/shop/accessories/trail-boot-1212",
+   "title": "Trail Boot 1212",
+   "type": "product",
+   "legacy_id": 1212
+  },
+  {
+   "path": "/shop/boots/classic-sock-1213",
+   "title": "Classic Sock 1213",
+   "type": "product",
+   "legacy_id": 1213
+  },
+  {
+   "path": "/shop/socks/cedar-wallet-1214",
+   "title": "Cedar Wallet 1214",
+   "type": "product",
+   "legacy_id": 1214
+  },
+  {
+   "path": "/shop/sale/swift-pack-1215",
+   "title": "Swift Pack 1215",
+   "type": "product",
+   "legacy_id": 1215
+  },
+  {
+   "path": "/shop/womens-shoes/river-runner-1216",
+   "title": "River Runner 1216",
+   "type": "product",
+   "legacy_id": 1216
+  },
+  {
+   "path": "/shop/boots/coastal-belt-1217",
+   "title": "Coastal Belt 1217",
+   "type": "product",
+   "legacy_id": 1217
+  },
+  {
+   "path": "/shop/socks/summit-mule-1218",
+   "title": "Summit Mule 1218",
+   "type": "product",
+   "legacy_id": 1218
+  },
+  {
+   "path": "/shop/socks/ember-bottle-1219",
+   "title": "Ember Bottle 1219",
+   "type": "product",
+   "legacy_id": 1219
+  },
+  {
+   "path": "/shop/sale/classic-jacket-1220",
+   "title": "Classic Jacket 1220",
+   "type": "product",
+   "legacy_id": 1220
+  },
+  {
+   "path": "/shop/accessories/urban-mule-1221",
+   "title": "Urban Mule 1221",
+   "type": "product",
+   "legacy_id": 1221
+  },
+  {
+   "path": "/shop/kids-shoes/swift-wallet-1222",
+   "title": "Swift Wallet 1222",
+   "type": "product",
+   "legacy_id": 1222
+  },
+  {
+   "path": "/shop/kids-shoes/river-vest-1223",
+   "title": "River Vest 1223",
+   "type": "product",
+   "legacy_id": 1223
+  },
+  {
+   "path": "/shop/accessories/maple-mule-1224",
+   "title": "Maple Mule 1224",
+   "type": "product",
+   "legacy_id": 1224
+  },
+  {
+   "path": "/shop/backpacks/swift-bottle-1225",
+   "title": "Swift Bottle 1225",
+   "type": "product",
+   "legacy_id": 1225
+  },
+  {
+   "path": "/shop/socks/harbor-cap-1226",
+   "title": "Harbor Cap 1226",
+   "type": "product",
+   "legacy_id": 1226
+  },
+  {
+   "path": "/shop/sandals/river-cap-1227",
+   "title": "River Cap 1227",
+   "type": "product",
+   "legacy_id": 1227
+  },
+  {
+   "path": "/shop/backpacks/ember-cap-1228",
+   "title": "Ember Cap 1228",
+   "type": "product",
+   "legacy_id": 1228
+  },
+  {
+   "path": "/shop/boots/coastal-mule-1229",
+   "title": "Coastal Mule 1229",
+   "type": "product",
+   "legacy_id": 1229
+  },
+  {
+   "path": "/shop/mens-shoes/alpine-runner-1230",
+   "title": "Alpine Runner 1230",
+   "type": "product",
+   "legacy_id": 1230
+  },
+  {
+   "path": "/shop/mens-shoes/bold-clog-1231",
+   "title": "Bold Clog 1231",
+   "type": "product",
+   "legacy_id": 1231
+  },
+  {
+   "path": "/shop/sale/heavy-bottle-1232",
+   "title": "Heavy Bottle 1232",
+   "type": "product",
+   "legacy_id": 1232
+  },
+  {
+   "path": "/shop/sandals/river-walker-1233",
+   "title": "River Walker 1233",
+   "type": "product",
+   "legacy_id": 1233
+  },
+  {
+   "path": "/shop/accessories/river-walker-1234",
+   "title": "River Walker 1234",
+   "type": "product",
+   "legacy_id": 1234
+  },
+  {
+   "path": "/shop/running/summit-loafer-1235",
+   "title": "Summit Loafer 1235",
+   "type": "product",
+   "legacy_id": 1235
+  },
+  {
+   "path": "/shop/boots/harbor-vest-1236",
+   "title": "Harbor Vest 1236",
+   "type": "product",
+   "legacy_id": 1236
+  },
+  {
+   "path": "/shop/socks/bold-walker-1237",
+   "title": "Bold Walker 1237",
+   "type": "product",
+   "legacy_id": 1237
+  },
+  {
+   "path": "/shop/kids-shoes/classic-jacket-1238",
+   "title": "Classic Jacket 1238",
+   "type": "product",
+   "legacy_id": 1238
+  },
+  {
+   "path": "/shop/mens-shoes/bold-boot-1239",
+   "title": "Bold Boot 1239",
+   "type": "product",
+   "legacy_id": 1239
+  },
+  {
+   "path": "/shop/womens-shoes/harbor-jacket-1240",
+   "title": "Harbor Jacket 1240",
+   "type": "product",
+   "legacy_id": 1240
+  },
+  {
+   "path": "/shop/sandals/quiet-walker-1241",
+   "title": "Quiet Walker 1241",
+   "type": "product",
+   "legacy_id": 1241
+  },
+  {
+   "path": "/shop/womens-shoes/ember-sandal-1242",
+   "title": "Ember Sandal 1242",
+   "type": "product",
+   "legacy_id": 1242
+  },
+  {
+   "path": "/shop/kids-shoes/meadow-jacket-1243",
+   "title": "Meadow Jacket 1243",
+   "type": "product",
+   "legacy_id": 1243
+  },
+  {
+   "path": "/shop/accessories/harbor-jacket-1244",
+   "title": "Harbor Jacket 1244",
+   "type": "product",
+   "legacy_id": 1244
+  },
+  {
+   "path": "/shop/sale/coastal-clog-1245",
+   "title": "Coastal Clog 1245",
+   "type": "product",
+   "legacy_id": 1245
+  },
+  {
+   "path": "/shop/socks/harbor-glove-1246",
+   "title": "Harbor Glove 1246",
+   "type": "product",
+   "legacy_id": 1246
+  },
+  {
+   "path": "/shop/kids-shoes/light-cap-1247",
+   "title": "Light Cap 1247",
+   "type": "product",
+   "legacy_id": 1247
+  },
+  {
+   "path": "/shop/womens-shoes/bold-vest-1248",
+   "title": "Bold Vest 1248",
+   "type": "product",
+   "legacy_id": 1248
+  },
+  {
+   "path": "/shop/socks/ember-cap-1249",
+   "title": "Ember Cap 1249",
+   "type": "product",
+   "legacy_id": 1249
+  },
+  {
+   "path": "/shop/boots/meadow-belt-1250",
+   "title": "Meadow Belt 1250",
+   "type": "product",
+   "legacy_id": 1250
+  },
+  {
+   "path": "/shop/running/quiet-belt-1251",
+   "title": "Quiet Belt 1251",
+   "type": "product",
+   "legacy_id": 1251
+  },
+  {
+   "path": "/shop/socks/quiet-sock-1252",
+   "title": "Quiet Sock 1252",
+   "type": "product",
+   "legacy_id": 1252
+  },
+  {
+   "path": "/shop/sale/quiet-walker-1253",
+   "title": "Quiet Walker 1253",
+   "type": "product",
+   "legacy_id": 1253
+  },
+  {
+   "path": "/shop/boots/swift-runner-1254",
+   "title": "Swift Runner 1254",
+   "type": "product",
+   "legacy_id": 1254
+  },
+  {
+   "path": "/shop/mens-shoes/coastal-bottle-1255",
+   "title": "Coastal Bottle 1255",
+   "type": "product",
+   "legacy_id": 1255
+  },
+  {
+   "path": "/shop/running/swift-boot-1256",
+   "title": "Swift Boot 1256",
+   "type": "product",
+   "legacy_id": 1256
+  },
+  {
+   "path": "/shop/womens-shoes/frost-belt-1257",
+   "title": "Frost Belt 1257",
+   "type": "product",
+   "legacy_id": 1257
+  },
+  {
+   "path": "/shop/socks/urban-tote-1258",
+   "title": "Urban Tote 1258",
+   "type": "product",
+   "legacy_id": 1258
+  },
+  {
+   "path": "/shop/backpacks/bold-glove-1259",
+   "title": "Bold Glove 1259",
+   "type": "product",
+   "legacy_id": 1259
+  },
+  {
+   "path": "/shop/running/maple-glove-1260",
+   "title": "Maple Glove 1260",
+   "type": "product",
+   "legacy_id": 1260
+  },
+  {
+   "path": "/shop/backpacks/summit-scarf-1261",
+   "title": "Summit Scarf 1261",
+   "type": "product",
+   "legacy_id": 1261
+  },
+  {
+   "path": "/shop/womens-shoes/light-loafer-1262",
+   "title": "Light Loafer 1262",
+   "type": "product",
+   "legacy_id": 1262
+  },
+  {
+   "path": "/shop/backpacks/cedar-pack-1263",
+   "title": "Cedar Pack 1263",
+   "type": "product",
+   "legacy_id": 1263
+  },
+  {
+   "path": "/shop/bags/harbor-belt-1264",
+   "title": "Harbor Belt 1264",
+   "type": "product",
+   "legacy_id": 1264
+  },
+  {
+   "path": "/shop/kids-shoes/light-glove-1265",
+   "title": "Light Glove 1265",
+   "type": "product",
+   "legacy_id": 1265
+  },
+  {
+   "path": "/shop/socks/summit-cap-1266",
+   "title": "Summit Cap 1266",
+   "type": "product",
+   "legacy_id": 1266
+  },
+  {
+   "path": "/shop/sale/heavy-bottle-1267",
+   "title": "Heavy Bottle 1267",
+   "type": "product",
+   "legacy_id": 1267
+  },
+  {
+   "path": "/shop/womens-shoes/meadow-clog-1268",
+   "title": "Meadow Clog 1268",
+   "type": "product",
+   "legacy_id": 1268
+  },
+  {
+   "path": "/shop/womens-shoes/cedar-scarf-1269",
+   "title": "Cedar Scarf 1269",
+   "type": "product",
+   "legacy_id": 1269
+  },
+  {
+   "path": "/shop/bags/frost-loafer-1270",
+   "title": "Frost Loafer 1270",
+   "type": "product",
+   "legacy_id": 1270
+  },
+  {
+   "path": "/shop/boots/maple-jacket-1271",
+   "title": "Maple Jacket 1271",
+   "type": "product",
+   "legacy_id": 1271
+  },
+  {
+   "path": "/shop/boots/trail-loafer-1272",
+   "title": "Trail Loafer 1272",
+   "type": "product",
+   "legacy_id": 1272
+  },
+  {
+   "path": "/shop/boots/quiet-loafer-1273",
+   "title": "Quiet Loafer 1273",
+   "type": "product",
+   "legacy_id": 1273
+  },
+  {
+   "path": "/shop/boots/maple-scarf-1274",
+   "title": "Maple Scarf 1274",
+   "type": "product",
+   "legacy_id": 1274
+  },
+  {
+   "path": "/shop/sandals/light-sock-1275",
+   "title": "Light Sock 1275",
+   "type": "product",
+   "legacy_id": 1275
+  },
+  {
+   "path": "/shop/womens-shoes/summit-glove-1276",
+   "title": "Summit Glove 1276",
+   "type": "product",
+   "legacy_id": 1276
+  },
+  {
+   "path": "/shop/accessories/summit-jacket-1277",
+   "title": "Summit Jacket 1277",
+   "type": "product",
+   "legacy_id": 1277
+  },
+  {
+   "path": "/shop/socks/coastal-jacket-1278",
+   "title": "Coastal Jacket 1278",
+   "type": "product",
+   "legacy_id": 1278
+  },
+  {
+   "path": "/shop/sandals/alpine-jacket-1279",
+   "title": "Alpine Jacket 1279",
+   "type": "product",
+   "legacy_id": 1279
+  },
+  {
+   "path": "/shop/socks/bold-wallet-1280",
+   "title": "Bold Wallet 1280",
+   "type": "product",
+   "legacy_id": 1280
+  },
+  {
+   "path": "/shop/sandals/bold-loafer-1281",
+   "title": "Bold Loafer 1281",
+   "type": "product",
+   "legacy_id": 1281
+  },
+  {
+   "path": "/shop/sandals/meadow-runner-1282",
+   "title": "Meadow Runner 1282",
+   "type": "product",
+   "legacy_id": 1282
+  },
+  {
+   "path": "/shop/bags/river-clog-1283",
+   "title": "River Clog 1283",
+   "type": "product",
+   "legacy_id": 1283
+  },
+  {
+   "path": "/shop/sandals/quiet-clog-1284",
+   "title": "Quiet Clog 1284",
+   "type": "product",
+   "legacy_id": 1284
+  },
+  {
+   "path": "/shop/kids-shoes/river-mule-1285",
+   "title": "River Mule 1285",
+   "type": "product",
+   "legacy_id": 1285
+  },
+  {
+   "path": "/shop/womens-shoes/heavy-tote-1286",
+   "title": "Heavy Tote 1286",
+   "type": "product",
+   "legacy_id": 1286
+  },
+  {
+   "path": "/shop/mens-shoes/cedar-cap-1287",
+   "title": "Cedar Cap 1287",
+   "type": "product",
+   "legacy_id": 1287
+  },
+  {
+   "path": "/shop/mens-shoes/bold-sneaker-1288",
+   "title": "Bold Sneaker 1288",
+   "type": "product",
+   "legacy_id": 1288
+  },
+  {
+   "path": "/shop/accessories/frost-tote-1289",
+   "title": "Frost Tote 1289",
+   "type": "product",
+   "legacy_id": 1289
+  },
+  {
+   "path": "/shop/sale/alpine-runner-1290",
+   "title": "Alpine Runner 1290",
+   "type": "product",
+   "legacy_id": 1290
+  },
+  {
+   "path": "/shop/accessories/harbor-loafer-1291",
+   "title": "Harbor Loafer 1291",
+   "type": "product",
+   "legacy_id": 1291
+  },
+  {
+   "path": "/shop/socks/frost-cap-1292",
+   "title": "Frost Cap 1292",
+   "type": "product",
+   "legacy_id": 1292
+  },
+  {
+   "path": "/shop/womens-shoes/urban-scarf-1293",
+   "title": "Urban Scarf 1293",
+   "type": "product",
+   "legacy_id": 1293
+  },
+  {
+   "path": "/shop/sandals/coastal-boot-1294",
+   "title": "Coastal Boot 1294",
+   "type": "product",
+   "legacy_id": 1294
+  },
+  {
+   "path": "/shop/sale/urban-runner-1295",
+   "title": "Urban Runner 1295",
+   "type": "product",
+   "legacy_id": 1295
+  },
+  {
+   "path": "/shop/sale/light-boot-1296",
+   "title": "Light Boot 1296",
+   "type": "product",
+   "legacy_id": 1296
+  },
+  {
+   "path": "/shop/running/harbor-sock-1297",
+   "title": "Harbor Sock 1297",
+   "type": "product",
+   "legacy_id": 1297
+  },
+  {
+   "path": "/shop/sandals/maple-sneaker-1298",
+   "title": "Maple Sneaker 1298",
+   "type": "product",
+   "legacy_id": 1298
+  },
+  {
+   "path": "/shop/sandals/cedar-wallet-1299",
+   "title": "Cedar Wallet 1299",
+   "type": "product",
+   "legacy_id": 1299
+  },
+  {
+   "path": "/shop/sale/summit-scarf-1300",
+   "title": "Summit Scarf 1300",
+   "type": "product",
+   "legacy_id": 1300
+  },
+  {
+   "path": "/shop/backpacks/light-vest-1301",
+   "title": "Light Vest 1301",
+   "type": "product",
+   "legacy_id": 1301
+  },
+  {
+   "path": "/shop/accessories/frost-loafer-1302",
+   "title": "Frost Loafer 1302",
+   "type": "product",
+   "legacy_id": 1302
+  },
+  {
+   "path": "/shop/sale/swift-bottle-1303",
+   "title": "Swift Bottle 1303",
+   "type": "product",
+   "legacy_id": 1303
+  },
+  {
+   "path": "/shop/bags/meadow-runner-1304",
+   "title": "Meadow Runner 1304",
+   "type": "product",
+   "legacy_id": 1304
+  },
+  {
+   "path": "/shop/socks/urban-jacket-1305",
+   "title": "Urban Jacket 1305",
+   "type": "product",
+   "legacy_id": 1305
+  },
+  {
+   "path": "/shop/sandals/trail-sneaker-1306",
+   "title": "Trail Sneaker 1306",
+   "type": "product",
+   "legacy_id": 1306
+  },
+  {
+   "path": "/shop/bags/trail-boot-1307",
+   "title": "Trail Boot 1307",
+   "type": "product",
+   "legacy_id": 1307
+  },
+  {
+   "path": "/shop/running/harbor-sandal-1308",
+   "title": "Harbor Sandal 1308",
+   "type": "product",
+   "legacy_id": 1308
+  },
+  {
+   "path": "/shop/sale/heavy-wallet-1309",
+   "title": "Heavy Wallet 1309",
+   "type": "product",
+   "legacy_id": 1309
+  },
+  {
+   "path": "/shop/running/heavy-scarf-1310",
+   "title": "Heavy Scarf 1310",
+   "type": "product",
+   "legacy_id": 1310
+  },
+  {
+   "path": "/shop/socks/river-bottle-1311",
+   "title": "River Bottle 1311",
+   "type": "product",
+   "legacy_id": 1311
+  },
+  {
+   "path": "/shop/mens-shoes/alpine-belt-1312",
+   "title": "Alpine Belt 1312",
+   "type": "product",
+   "legacy_id": 1312
+  },
+  {
+   "path": "/shop/womens-shoes/maple-cap-1313",
+   "title": "Maple Cap 1313",
+   "type": "product",
+   "legacy_id": 1313
+  },
+  {
+   "path": "/shop/kids-shoes/alpine-sandal-1314",
+   "title": "Alpine Sandal 1314",
+   "type": "product",
+   "legacy_id": 1314
+  },
+  {
+   "path": "/shop/mens-shoes/swift-jacket-1315",
+   "title": "Swift Jacket 1315",
+   "type": "product",
+   "legacy_id": 1315
+  },
+  {
+   "path": "/shop/sandals/maple-walker-1316",
+   "title": "Maple Walker 1316",
+   "type": "product",
+   "legacy_id": 1316
+  },
+  {
+   "path": "/shop/kids-shoes/classic-pack-1317",
+   "title": "Classic Pack 1317",
+   "type": "product",
+   "legacy_id": 1317
+  },
+  {
+   "path": "/shop/accessories/meadow-pack-1318",
+   "title": "Meadow Pack 1318",
+   "type": "product",
+   "legacy_id": 1318
+  },
+  {
+   "path": "/shop/accessories/bold-vest-1319",
+   "title": "Bold Vest 1319",
+   "type": "product",
+   "legacy_id": 1319
+  },
+  {
+   "path": "/shop/backpacks/ember-sock-1320",
+   "title": "Ember Sock 1320",
+   "type": "product",
+   "legacy_id": 1320
+  },
+  {
+   "path": "/shop/bags/heavy-belt-1321",
+   "title": "Heavy Belt 1321",
+   "type": "product",
+   "legacy_id": 1321
+  },
+  {
+   "path": "/shop/sale/heavy-cap-1322",
+   "title": "Heavy Cap 1322",
+   "type": "product",
+   "legacy_id": 1322
+  },
+  {
+   "path": "/shop/backpacks/frost-mule-1323",
+   "title": "Frost Mule 1323",
+   "type": "product",
+   "legacy_id": 1323
+  },
+  {
+   "path": "/shop/bags/coastal-vest-1324",
+   "title": "Coastal Vest 1324",
+   "type": "product",
+   "legacy_id": 1324
+  },
+  {
+   "path": "/shop/womens-shoes/summit-mule-1325",
+   "title": "Summit Mule 1325",
+   "type": "product",
+   "legacy_id": 1325
+  },
+  {
+   "path": "/shop/bags/maple-sock-1326",
+   "title": "Maple Sock 1326",
+   "type": "product",
+   "legacy_id": 1326
+  },
+  {
+   "path": "/shop/kids-shoes/swift-pack-1327",
+   "title": "Swift Pack 1327",
+   "type": "product",
+   "legacy_id": 1327
+  },
+  {
+   "path": "/shop/socks/river-sneaker-1328",
+   "title": "River Sneaker 1328",
+   "type": "product",
+   "legacy_id": 1328
+  },
+  {
+   "path": "/shop/sale/coastal-walker-1329",
+   "title": "Coastal Walker 1329",
+   "type": "product",
+   "legacy_id": 1329
+  },
+  {
+   "path": "/shop/backpacks/bold-runner-1330",
+   "title": "Bold Runner 1330",
+   "type": "product",
+   "legacy_id": 1330
+  },
+  {
+   "path": "/shop/running/meadow-jacket-1331",
+   "title": "Meadow Jacket 1331",
+   "type": "product",
+   "legacy_id": 1331
+  },
+  {
+   "path": "/shop/bags/harbor-tote-1332",
+   "title": "Harbor Tote 1332",
+   "type": "product",
+   "legacy_id": 1332
+  },
+  {
+   "path": "/shop/kids-shoes/heavy-scarf-1333",
+   "title": "Heavy Scarf 1333",
+   "type": "product",
+   "legacy_id": 1333
+  },
+  {
+   "path": "/shop/kids-shoes/coastal-sneaker-1334",
+   "title": "Coastal Sneaker 1334",
+   "type": "product",
+   "legacy_id": 1334
+  },
+  {
+   "path": "/shop/socks/coastal-sneaker-1335",
+   "title": "Coastal Sneaker 1335",
+   "type": "product",
+   "legacy_id": 1335
+  },
+  {
+   "path": "/shop/accessories/swift-sandal-1336",
+   "title": "Swift Sandal 1336",
+   "type": "product",
+   "legacy_id": 1336
+  },
+  {
+   "path": "/shop/running/heavy-runner-1337",
+   "title": "Heavy Runner 1337",
+   "type": "product",
+   "legacy_id": 1337
+  },
+  {
+   "path": "/shop/womens-shoes/light-sandal-1338",
+   "title": "Light Sandal 1338",
+   "type": "product",
+   "legacy_id": 1338
+  },
+  {
+   "path": "/shop/accessories/meadow-belt-1339",
+   "title": "Meadow Belt 1339",
+   "type": "product",
+   "legacy_id": 1339
+  },
+  {
+   "path": "/shop/backpacks/ember-boot-1340",
+   "title": "Ember Boot 1340",
+   "type": "product",
+   "legacy_id": 1340
+  },
+  {
+   "path": "/shop/accessories/cedar-loafer-1341",
+   "title": "Cedar Loafer 1341",
+   "type": "product",
+   "legacy_id": 1341
+  },
+  {
+   "path": "/shop/boots/frost-sneaker-1342",
+   "title": "Frost Sneaker 1342",
+   "type": "product",
+   "legacy_id": 1342
+  },
+  {
+   "path": "/shop/bags/trail-pack-1343",
+   "title": "Trail Pack 1343",
+   "type": "product",
+   "legacy_id": 1343
+  },
+  {
+   "path": "/shop/backpacks/quiet-loafer-1344",
+   "title": "Quiet Loafer 1344",
+   "type": "product",
+   "legacy_id": 1344
+  },
+  {
+   "path": "/shop/socks/quiet-walker-1345",
+   "title": "Quiet Walker 1345",
+   "type": "product",
+   "legacy_id": 1345
+  },
+  {
+   "path": "/shop/backpacks/harbor-sneaker-1346",
+   "title": "Harbor Sneaker 1346",
+   "type": "product",
+   "legacy_id": 1346
+  },
+  {
+   "path": "/shop/sandals/heavy-cap-1347",
+   "title": "Heavy Cap 1347",
+   "type": "product",
+   "legacy_id": 1347
+  },
+  {
+   "path": "/shop/womens-shoes/alpine-wallet-1348",
+   "title": "Alpine Wallet 1348",
+   "type": "product",
+   "legacy_id": 1348
+  },
+  {
+   "path": "/shop/backpacks/frost-cap-1349",
+   "title": "Frost Cap 1349",
+   "type": "product",
+   "legacy_id": 1349
+  },
+  {
+   "path": "/shop/womens-shoes/urban-glove-1350",
+   "title": "Urban Glove 1350",
+   "type": "product",
+   "legacy_id": 1350
+  },
+  {
+   "path": "/shop/sale/light-boot-1351",
+   "title": "Light Boot 1351",
+   "type": "product",
+   "legacy_id": 1351
+  },
+  {
+   "path": "/shop/womens-shoes/river-jacket-1352",
+   "title": "River Jacket 1352",
+   "type": "product",
+   "legacy_id": 1352
+  },
+  {
+   "path": "/shop/bags/cedar-runner-1353",
+   "title": "Cedar Runner 1353",
+   "type": "product",
+   "legacy_id": 1353
+  },
+  {
+   "path": "/shop/boots/maple-sock-1354",
+   "title": "Maple Sock 1354",
+   "type": "product",
+   "legacy_id": 1354
+  },
+  {
+   "path": "/shop/mens-shoes/classic-jacket-1355",
+   "title": "Classic Jacket 1355",
+   "type": "product",
+   "legacy_id": 1355
+  },
+  {
+   "path": "/shop/boots/quiet-sandal-1356",
+   "title": "Quiet Sandal 1356",
+   "type": "product",
+   "legacy_id": 1356
+  },
+  {
+   "path": "/shop/boots/river-mule-1357",
+   "title": "River Mule 1357",
+   "type": "product",
+   "legacy_id": 1357
+  },
+  {
+   "path": "/shop/socks/summit-wallet-1358",
+   "title": "Summit Wallet 1358",
+   "type": "product",
+   "legacy_id": 1358
+  },
+  {
+   "path": "/shop/running/urban-belt-1359",
+   "title": "Urban Belt 1359",
+   "type": "product",
+   "legacy_id": 1359
+  },
+  {
+   "path": "/shop/womens-shoes/quiet-wallet-1360",
+   "title": "Quiet Wallet 1360",
+   "type": "product",
+   "legacy_id": 1360
+  },
+  {
+   "path": "/shop/boots/summit-cap-1361",
+   "title": "Summit Cap 1361",
+   "type": "product",
+   "legacy_id": 1361
+  },
+  {
+   "path": "/shop/backpacks/maple-scarf-1362",
+   "title": "Maple Scarf 1362",
+   "type": "product",
+   "legacy_id": 1362
+  },
+  {
+   "path": "/shop/womens-shoes/river-loafer-1363",
+   "title": "River Loafer 1363",
+   "type": "product",
+   "legacy_id": 1363
+  },
+  {
+   "path": "/shop/kids-shoes/light-boot-1364",
+   "title": "Light Boot 1364",
+   "type": "product",
+   "legacy_id": 1364
+  },
+  {
+   "path": "/shop/running/heavy-tote-1365",
+   "title": "Heavy Tote 1365",
+   "type": "product",
+   "legacy_id": 1365
+  },
+  {
+   "path": "/shop/backpacks/river-walker-1366",
+   "title": "River Walker 1366",
+   "type": "product",
+   "legacy_id": 1366
+  },
+  {
+   "path": "/shop/running/urban-boot-1367",
+   "title": "Urban Boot 1367",
+   "type": "product",
+   "legacy_id": 1367
+  },
+  {
+   "path": "/shop/womens-shoes/swift-tote-1368",
+   "title": "Swift Tote 1368",
+   "type": "product",
+   "legacy_id": 1368
+  },
+  {
+   "path": "/shop/womens-shoes/harbor-bottle-1369",
+   "title": "Harbor Bottle 1369",
+   "type": "product",
+   "legacy_id": 1369
+  },
+  {
+   "path": "/shop/socks/summit-bottle-1370",
+   "title": "Summit Bottle 1370",
+   "type": "product",
+   "legacy_id": 1370
+  },
+  {
+   "path": "/shop/kids-shoes/light-pack-1371",
+   "title": "Light Pack 1371",
+   "type": "product",
+   "legacy_id": 1371
+  },
+  {
+   "path": "/shop/sandals/river-vest-1372",
+   "title": "River Vest 1372",
+   "type": "product",
+   "legacy_id": 1372
+  },
+  {
+   "path": "/shop/bags/harbor-runner-1373",
+   "title": "Harbor Runner 1373",
+   "type": "product",
+   "legacy_id": 1373
+  },
+  {
+   "path": "/shop/sale/summit-sock-1374",
+   "title": "Summit Sock 1374",
+   "type": "product",
+   "legacy_id": 1374
+  },
+  {
+   "path": "/shop/boots/ember-runner-1375",
+   "title": "Ember Runner 1375",
+   "type": "product",
+   "legacy_id": 1375
+  },
+  {
+   "path": "/shop/sandals/summit-pack-1376",
+   "title": "Summit Pack 1376",
+   "type": "product",
+   "legacy_id": 1376
+  },
+  {
+   "path": "/shop/womens-shoes/alpine-jacket-1377",
+   "title": "Alpine Jacket 1377",
+   "type": "product",
+   "legacy_id": 1377
+  },
+  {
+   "path": "/shop/running/frost-wallet-1378",
+   "title": "Frost Wallet 1378",
+   "type": "product",
+   "legacy_id": 1378
+  },
+  {
+   "path": "/shop/boots/ember-scarf-1379",
+   "title": "Ember Scarf 1379",
+   "type": "product",
+   "legacy_id": 1379
+  },
+  {
+   "path": "/shop/boots/classic-tote-1380",
+   "title": "Classic Tote 1380",
+   "type": "product",
+   "legacy_id": 1380
+  },
+  {
+   "path": "/shop/socks/frost-cap-1381",
+   "title": "Frost Cap 1381",
+   "type": "product",
+   "legacy_id": 1381
+  },
+  {
+   "path": "/shop/accessories/bold-glove-1382",
+   "title": "Bold Glove 1382",
+   "type": "product",
+   "legacy_id": 1382
+  },
+  {
+   "path": "/shop/kids-shoes/ember-sneaker-1383",
+   "title": "Ember Sneaker 1383",
+   "type": "product",
+   "legacy_id": 1383
+  },
+  {
+   "path": "/shop/running/quiet-sneaker-1384",
+   "title": "Quiet Sneaker 1384",
+   "type": "product",
+   "legacy_id": 1384
+  },
+  {
+   "path": "/shop/womens-shoes/trail-pack-1385",
+   "title": "Trail Pack 1385",
+   "type": "product",
+   "legacy_id": 1385
+  },
+  {
+   "path": "/shop/backpacks/light-sock-1386",
+   "title": "Light Sock 1386",
+   "type": "product",
+   "legacy_id": 1386
+  },
+  {
+   "path": "/shop/sandals/harbor-scarf-1387",
+   "title": "Harbor Scarf 1387",
+   "type": "product",
+   "legacy_id": 1387
+  },
+  {
+   "path": "/shop/boots/urban-glove-1388",
+   "title": "Urban Glove 1388",
+   "type": "product",
+   "legacy_id": 1388
+  },
+  {
+   "path": "/shop/backpacks/cedar-boot-1389",
+   "title": "Cedar Boot 1389",
+   "type": "product",
+   "legacy_id": 1389
+  },
+  {
+   "path": "/shop/accessories/light-sock-1390",
+   "title": "Light Sock 1390",
+   "type": "product",
+   "legacy_id": 1390
+  },
+  {
+   "path": "/shop/socks/frost-mule-1391",
+   "title": "Frost Mule 1391",
+   "type": "product",
+   "legacy_id": 1391
+  },
+  {
+   "path": "/shop/boots/urban-mule-1392",
+   "title": "Urban Mule 1392",
+   "type": "product",
+   "legacy_id": 1392
+  },
+  {
+   "path": "/shop/accessories/heavy-scarf-1393",
+   "title": "Heavy Scarf 1393",
+   "type": "product",
+   "legacy_id": 1393
+  },
+  {
+   "path": "/shop/mens-shoes/light-boot-1394",
+   "title": "Light Boot 1394",
+   "type": "product",
+   "legacy_id": 1394
+  },
+  {
+   "path": "/shop/running/alpine-glove-1395",
+   "title": "Alpine Glove 1395",
+   "type": "product",
+   "legacy_id": 1395
+  },
+  {
+   "path": "/shop/kids-shoes/meadow-tote-1396",
+   "title": "Meadow Tote 1396",
+   "type": "product",
+   "legacy_id": 1396
+  },
+  {
+   "path": "/shop/backpacks/frost-loafer-1397",
+   "title": "Frost Loafer 1397",
+   "type": "product",
+   "legacy_id": 1397
+  },
+  {
+   "path": "/shop/kids-shoes/swift-wallet-1398",
+   "title": "Swift Wallet 1398",
+   "type": "product",
+   "legacy_id": 1398
+  },
+  {
+   "path": "/shop/sale/light-cap-1399",
+   "title": "Light Cap 1399",
+   "type": "product",
+   "legacy_id": 1399
+  },
+  {
+   "path": "/shop/sale/river-clog-1400",
+   "title": "River Clog 1400",
+   "type": "product",
+   "legacy_id": 1400
+  },
+  {
+   "path": "/shop/running/trail-tote-1401",
+   "title": "Trail Tote 1401",
+   "type": "product",
+   "legacy_id": 1401
+  },
+  {
+   "path": "/shop/mens-shoes/harbor-jacket-1402",
+   "title": "Harbor Jacket 1402",
+   "type": "product",
+   "legacy_id": 1402
+  },
+  {
+   "path": "/shop/bags/light-sneaker-1403",
+   "title": "Light Sneaker 1403",
+   "type": "product",
+   "legacy_id": 1403
+  },
+  {
+   "path": "/shop/bags/classic-clog-1404",
+   "title": "Classic Clog 1404",
+   "type": "product",
+   "legacy_id": 1404
+  },
+  {
+   "path": "/shop/socks/heavy-scarf-1405",
+   "title": "Heavy Scarf 1405",
+   "type": "product",
+   "legacy_id": 1405
+  },
+  {
+   "path": "/shop/running/light-belt-1406",
+   "title": "Light Belt 1406",
+   "type": "product",
+   "legacy_id": 1406
+  },
+  {
+   "path": "/shop/sale/summit-walker-1407",
+   "title": "Summit Walker 1407",
+   "type": "product",
+   "legacy_id": 1407
+  },
+  {
+   "path": "/shop/bags/swift-sandal-1408",
+   "title": "Swift Sandal 1408",
+   "type": "product",
+   "legacy_id": 1408
+  },
+  {
+   "path": "/shop/backpacks/maple-boot-1409",
+   "title": "Maple Boot 1409",
+   "type": "product",
+   "legacy_id": 1409
+  },
+  {
+   "path": "/shop/accessories/meadow-bottle-1410",
+   "title": "Meadow Bottle 1410",
+   "type": "product",
+   "legacy_id": 1410
+  },
+  {
+   "path": "/shop/backpacks/harbor-cap-1411",
+   "title": "Harbor Cap 1411",
+   "type": "product",
+   "legacy_id": 1411
+  },
+  {
+   "path": "/shop/bags/cedar-bottle-1412",
+   "title": "Cedar Bottle 1412",
+   "type": "product",
+   "legacy_id": 1412
+  },
+  {
+   "path": "/shop/womens-shoes/classic-clog-1413",
+   "title": "Classic Clog 1413",
+   "type": "product",
+   "legacy_id": 1413
+  },
+  {
+   "path": "/shop/socks/ember-scarf-1414",
+   "title": "Ember Scarf 1414",
+   "type": "product",
+   "legacy_id": 1414
+  },
+  {
+   "path": "/shop/bags/ember-bottle-1415",
+   "title": "Ember Bottle 1415",
+   "type": "product",
+   "legacy_id": 1415
+  },
+  {
+   "path": "/shop/mens-shoes/trail-scarf-1416",
+   "title": "Trail Scarf 1416",
+   "type": "product",
+   "legacy_id": 1416
+  },
+  {
+   "path": "/shop/bags/alpine-bottle-1417",
+   "title": "Alpine Bottle 1417",
+   "type": "product",
+   "legacy_id": 1417
+  },
+  {
+   "path": "/shop/accessories/summit-cap-1418",
+   "title": "Summit Cap 1418",
+   "type": "product",
+   "legacy_id": 1418
+  },
+  {
+   "path": "/shop/womens-shoes/urban-sock-1419",
+   "title": "Urban Sock 1419",
+   "type": "product",
+   "legacy_id": 1419
+  },
+  {
+   "path": "/shop/socks/cedar-sock-1420",
+   "title": "Cedar Sock 1420",
+   "type": "product",
+   "legacy_id": 1420
+  },
+  {
+   "path": "/shop/backpacks/river-walker-1421",
+   "title": "River Walker 1421",
+   "type": "product",
+   "legacy_id": 1421
+  },
+  {
+   "path": "/shop/running/classic-sneaker-1422",
+   "title": "Classic Sneaker 1422",
+   "type": "product",
+   "legacy_id": 1422
+  },
+  {
+   "path": "/shop/sale/frost-cap-1423",
+   "title": "Frost Cap 1423",
+   "type": "product",
+   "legacy_id": 1423
+  },
+  {
+   "path": "/shop/womens-shoes/river-sock-1424",
+   "title": "River Sock 1424",
+   "type": "product",
+   "legacy_id": 1424
+  },
+  {
+   "path": "/shop/bags/meadow-mule-1425",
+   "title": "Meadow Mule 1425",
+   "type": "product",
+   "legacy_id": 1425
+  },
+  {
+   "path": "/shop/sale/heavy-sock-1426",
+   "title": "Heavy Sock 1426",
+   "type": "product",
+   "legacy_id": 1426
+  },
+  {
+   "path": "/shop/womens-shoes/harbor-clog-1427",
+   "title": "Harbor Clog 1427",
+   "type": "product",
+   "legacy_id": 1427
+  },
+  {
+   "path": "/shop/socks/urban-boot-1428",
+   "title": "Urban Boot 1428",
+   "type": "product",
+   "legacy_id": 1428
+  },
+  {
+   "path": "/shop/socks/light-boot-1429",
+   "title": "Light Boot 1429",
+   "type": "product",
+   "legacy_id": 1429
+  },
+  {
+   "path": "/shop/boots/cedar-runner-1430",
+   "title": "Cedar Runner 1430",
+   "type": "product",
+   "legacy_id": 1430
+  },
+  {
+   "path": "/shop/mens-shoes/bold-cap-1431",
+   "title": "Bold Cap 1431",
+   "type": "product",
+   "legacy_id": 1431
+  },
+  {
+   "path": "/shop/womens-shoes/summit-tote-1432",
+   "title": "Summit Tote 1432",
+   "type": "product",
+   "legacy_id": 1432
+  },
+  {
+   "path": "/shop/socks/cedar-jacket-1433",
+   "title": "Cedar Jacket 1433",
+   "type": "product",
+   "legacy_id": 1433
+  },
+  {
+   "path": "/shop/sandals/river-sandal-1434",
+   "title": "River Sandal 1434",
+   "type": "product",
+   "legacy_id": 1434
+  },
+  {
+   "path": "/shop/boots/bold-walker-1435",
+   "title": "Bold Walker 1435",
+   "type": "product",
+   "legacy_id": 1435
+  },
+  {
+   "path": "/shop/sandals/trail-jacket-1436",
+   "title": "Trail Jacket 1436",
+   "type": "product",
+   "legacy_id": 1436
+  },
+  {
+   "path": "/shop/backpacks/alpine-scarf-1437",
+   "title": "Alpine Scarf 1437",
+   "type": "product",
+   "legacy_id": 1437
+  },
+  {
+   "path": "/shop/running/light-vest-1438",
+   "title": "Light Vest 1438",
+   "type": "product",
+   "legacy_id": 1438
+  },
+  {
+   "path": "/shop/mens-shoes/quiet-cap-1439",
+   "title": "Quiet Cap 1439",
+   "type": "product",
+   "legacy_id": 1439
+  },
+  {
+   "path": "/shop/sandals/quiet-scarf-1440",
+   "title": "Quiet Scarf 1440",
+   "type": "product",
+   "legacy_id": 1440
+  },
+  {
+   "path": "/shop/kids-shoes/maple-runner-1441",
+   "title": "Maple Runner 1441",
+   "type": "product",
+   "legacy_id": 1441
+  },
+  {
+   "path": "/shop/socks/frost-pack-1442",
+   "title": "Frost Pack 1442",
+   "type": "product",
+   "legacy_id": 1442
+  },
+  {
+   "path": "/shop/mens-shoes/bold-pack-1443",
+   "title": "Bold Pack 1443",
+   "type": "product",
+   "legacy_id": 1443
+  },
+  {
+   "path": "/shop/sandals/classic-cap-1444",
+   "title": "Classic Cap 1444",
+   "type": "product",
+   "legacy_id": 1444
+  },
+  {
+   "path": "/shop/kids-shoes/coastal-bottle-1445",
+   "title": "Coastal Bottle 1445",
+   "type": "product",
+   "legacy_id": 1445
+  },
+  {
+   "path": "/shop/bags/summit-jacket-1446",
+   "title": "Summit Jacket 1446",
+   "type": "product",
+   "legacy_id": 1446
+  },
+  {
+   "path": "/shop/running/urban-tote-1447",
+   "title": "Urban Tote 1447",
+   "type": "product",
+   "legacy_id": 1447
+  },
+  {
+   "path": "/shop/running/alpine-boot-1448",
+   "title": "Alpine Boot 1448",
+   "type": "product",
+   "legacy_id": 1448
+  },
+  {
+   "path": "/shop/running/coastal-tote-1449",
+   "title": "Coastal Tote 1449",
+   "type": "product",
+   "legacy_id": 1449
+  },
+  {
+   "path": "/shop/boots/ember-cap-1450",
+   "title": "Ember Cap 1450",
+   "type": "product",
+   "legacy_id": 1450
+  },
+  {
+   "path": "/shop/womens-shoes/meadow-sneaker-1451",
+   "title": "Meadow Sneaker 1451",
+   "type": "product",
+   "legacy_id": 1451
+  },
+  {
+   "path": "/shop/boots/ember-sock-1452",
+   "title": "Ember Sock 1452",
+   "type": "product",
+   "legacy_id": 1452
+  },
+  {
+   "path": "/shop/boots/heavy-sock-1453",
+   "title": "Heavy Sock 1453",
+   "type": "product",
+   "legacy_id": 1453
+  },
+  {
+   "path": "/shop/backpacks/light-loafer-1454",
+   "title": "Light Loafer 1454",
+   "type": "product",
+   "legacy_id": 1454
+  },
+  {
+   "path": "/shop/socks/urban-jacket-1455",
+   "title": "Urban Jacket 1455",
+   "type": "product",
+   "legacy_id": 1455
+  },
+  {
+   "path": "/shop/mens-shoes/urban-sneaker-1456",
+   "title": "Urban Sneaker 1456",
+   "type": "product",
+   "legacy_id": 1456
+  },
+  {
+   "path": "/shop/boots/trail-clog-1457",
+   "title": "Trail Clog 1457",
+   "type": "product",
+   "legacy_id": 1457
+  },
+  {
+   "path": "/shop/bags/frost-belt-1458",
+   "title": "Frost Belt 1458",
+   "type": "product",
+   "legacy_id": 1458
+  },
+  {
+   "path": "/shop/boots/urban-tote-1459",
+   "title": "Urban Tote 1459",
+   "type": "product",
+   "legacy_id": 1459
+  },
+  {
+   "path": "/shop/kids-shoes/quiet-sock-1460",
+   "title": "Quiet Sock 1460",
+   "type": "product",
+   "legacy_id": 1460
+  },
+  {
+   "path": "/shop/mens-shoes/coastal-mule-1461",
+   "title": "Coastal Mule 1461",
+   "type": "product",
+   "legacy_id": 1461
+  },
+  {
+   "path": "/shop/mens-shoes/heavy-sandal-1462",
+   "title": "Heavy Sandal 1462",
+   "type": "product",
+   "legacy_id": 1462
+  },
+  {
+   "path": "/shop/bags/cedar-clog-1463",
+   "title": "Cedar Clog 1463",
+   "type": "product",
+   "legacy_id": 1463
+  },
+  {
+   "path": "/shop/mens-shoes/trail-vest-1464",
+   "title": "Trail Vest 1464",
+   "type": "product",
+   "legacy_id": 1464
+  },
+  {
+   "path": "/shop/socks/heavy-loafer-1465",
+   "title": "Heavy Loafer 1465",
+   "type": "product",
+   "legacy_id": 1465
+  },
+  {
+   "path": "/shop/sale/meadow-scarf-1466",
+   "title": "Meadow Scarf 1466",
+   "type": "product",
+   "legacy_id": 1466
+  },
+  {
+   "path": "/shop/socks/maple-walker-1467",
+   "title": "Maple Walker 1467",
+   "type": "product",
+   "legacy_id": 1467
+  },
+  {
+   "path": "/shop/sale/alpine-sneaker-1468",
+   "title": "Alpine Sneaker 1468",
+   "type": "product",
+   "legacy_id": 1468
+  },
+  {
+   "path": "/shop/kids-shoes/ember-mule-1469",
+   "title": "Ember Mule 1469",
+   "type": "product",
+   "legacy_id": 1469
+  },
+  {
+   "path": "/shop/accessories/heavy-boot-1470",
+   "title": "Heavy Boot 1470",
+   "type": "product",
+   "legacy_id": 1470
+  },
+  {
+   "path": "/shop/sale/harbor-sock-1471",
+   "title": "Harbor Sock 1471",
+   "type": "product",
+   "legacy_id": 1471
+  },
+  {
+   "path": "/shop/boots/cedar-mule-1472",
+   "title": "Cedar Mule 1472",
+   "type": "product",
+   "legacy_id": 1472
+  },
+  {
+   "path": "/shop/backpacks/bold-belt-1473",
+   "title": "Bold Belt 1473",
+   "type": "product",
+   "legacy_id": 1473
+  },
+  {
+   "path": "/shop/accessories/frost-sock-1474",
+   "title": "Frost Sock 1474",
+   "type": "product",
+   "legacy_id": 1474
+  },
+  {
+   "path": "/shop/mens-shoes/maple-belt-1475",
+   "title": "Maple Belt 1475",
+   "type": "product",
+   "legacy_id": 1475
+  },
+  {
+   "path": "/shop/accessories/quiet-walker-1476",
+   "title": "Quiet Walker 1476",
+   "type": "product",
+   "legacy_id": 1476
+  },
+  {
+   "path": "/shop/sandals/cedar-tote-1477",
+   "title": "Cedar Tote 1477",
+   "type": "product",
+   "legacy_id": 1477
+  },
+  {
+   "path": "/shop/accessories/light-runner-1478",
+   "title": "Light Runner 1478",
+   "type": "product",
+   "legacy_id": 1478
+  },
+  {
+   "path": "/shop/socks/maple-bottle-1479",
+   "title": "Maple Bottle 1479",
+   "type": "product",
+   "legacy_id": 1479
+  },
+  {
+   "path": "/shop/mens-shoes/cedar-belt-1480",
+   "title": "Cedar Belt 1480",
+   "type": "product",
+   "legacy_id": 1480
+  },
+  {
+   "path": "/shop/kids-shoes/urban-boot-1481",
+   "title": "Urban Boot 1481",
+   "type": "product",
+   "legacy_id": 1481
+  },
+  {
+   "path": "/shop/running/frost-clog-1482",
+   "title": "Frost Clog 1482",
+   "type": "product",
+   "legacy_id": 1482
+  },
+  {
+   "path": "/shop/boots/light-walker-1483",
+   "title": "Light Walker 1483",
+   "type": "product",
+   "legacy_id": 1483
+  },
+  {
+   "path": "/shop/sandals/harbor-walker-1484",
+   "title": "Harbor Walker 1484",
+   "type": "product",
+   "legacy_id": 1484
+  },
+  {
+   "path": "/shop/accessories/ember-belt-1485",
+   "title": "Ember Belt 1485",
+   "type": "product",
+   "legacy_id": 1485
+  },
+  {
+   "path": "/shop/sale/maple-loafer-1486",
+   "title": "Maple Loafer 1486",
+   "type": "product",
+   "legacy_id": 1486
+  },
+  {
+   "path": "/shop/bags/ember-tote-1487",
+   "title": "Ember Tote 1487",
+   "type": "product",
+   "legacy_id": 1487
+  },
+  {
+   "path": "/shop/kids-shoes/coastal-sock-1488",
+   "title": "Coastal Sock 1488",
+   "type": "product",
+   "legacy_id": 1488
+  },
+  {
+   "path": "/shop/mens-shoes/maple-jacket-1489",
+   "title": "Maple Jacket 1489",
+   "type": "product",
+   "legacy_id": 1489
+  },
+  {
+   "path": "/shop/backpacks/summit-bottle-1490",
+   "title": "Summit Bottle 1490",
+   "type": "product",
+   "legacy_id": 1490
+  },
+  {
+   "path": "/shop/mens-shoes/meadow-pack-1491",
+   "title": "Meadow Pack 1491",
+   "type": "product",
+   "legacy_id": 1491
+  },
+  {
+   "path": "/shop/accessories/light-vest-1492",
+   "title": "Light Vest 1492",
+   "type": "product",
+   "legacy_id": 1492
+  },
+  {
+   "path": "/shop/backpacks/light-sandal-1493",
+   "title": "Light Sandal 1493",
+   "type": "product",
+   "legacy_id": 1493
+  },
+  {
+   "path": "/shop/mens-shoes/ember-walker-1494",
+   "title": "Ember Walker 1494",
+   "type": "product",
+   "legacy_id": 1494
+  },
+  {
+   "path": "/shop/socks/bold-bottle-1495",
+   "title": "Bold Bottle 1495",
+   "type": "product",
+   "legacy_id": 1495
+  },
+  {
+   "path": "/shop/bags/light-loafer-1496",
+   "title": "Light Loafer 1496",
+   "type": "product",
+   "legacy_id": 1496
+  },
+  {
+   "path": "/shop/backpacks/frost-cap-1497",
+   "title": "Frost Cap 1497",
+   "type": "product",
+   "legacy_id": 1497
+  },
+  {
+   "path": "/shop/mens-shoes/harbor-loafer-1498",
+   "title": "Harbor Loafer 1498",
+   "type": "product",
+   "legacy_id": 1498
+  },
+  {
+   "path": "/shop/boots/bold-cap-1499",
+   "title": "Bold Cap 1499",
+   "type": "product",
+   "legacy_id": 1499
+  },
+  {
+   "path": "/shop/running/classic-mule-1500",
+   "title": "Classic Mule 1500",
+   "type": "product",
+   "legacy_id": 1500
+  },
+  {
+   "path": "/shop/womens-shoes/harbor-jacket-1501",
+   "title": "Harbor Jacket 1501",
+   "type": "product",
+   "legacy_id": 1501
+  },
+  {
+   "path": "/shop/boots/bold-glove-1502",
+   "title": "Bold Glove 1502",
+   "type": "product",
+   "legacy_id": 1502
+  },
+  {
+   "path": "/shop/mens-shoes/summit-pack-1503",
+   "title": "Summit Pack 1503",
+   "type": "product",
+   "legacy_id": 1503
+  },
+  {
+   "path": "/shop/accessories/heavy-wallet-1504",
+   "title": "Heavy Wallet 1504",
+   "type": "product",
+   "legacy_id": 1504
+  },
+  {
+   "path": "/shop/accessories/swift-scarf-1505",
+   "title": "Swift Scarf 1505",
+   "type": "product",
+   "legacy_id": 1505
+  },
+  {
+   "path": "/shop/bags/heavy-jacket-1506",
+   "title": "Heavy Jacket 1506",
+   "type": "product",
+   "legacy_id": 1506
+  },
+  {
+   "path": "/shop/bags/quiet-wallet-1507",
+   "title": "Quiet Wallet 1507",
+   "type": "product",
+   "legacy_id": 1507
+  },
+  {
+   "path": "/shop/bags/swift-pack-1508",
+   "title": "Swift Pack 1508",
+   "type": "product",
+   "legacy_id": 1508
+  },
+  {
+   "path": "/shop/kids-shoes/meadow-sock-1509",
+   "title": "Meadow Sock 1509",
+   "type": "product",
+   "legacy_id": 1509
+  },
+  {
+   "path": "/shop/backpacks/frost-tote-1510",
+   "title": "Frost Tote 1510",
+   "type": "product",
+   "legacy_id": 1510
+  },
+  {
+   "path": "/shop/running/quiet-wallet-1511",
+   "title": "Quiet Wallet 1511",
+   "type": "product",
+   "legacy_id": 1511
+  },
+  {
+   "path": "/shop/backpacks/cedar-cap-1512",
+   "title": "Cedar Cap 1512",
+   "type": "product",
+   "legacy_id": 1512
+  },
+  {
+   "path": "/shop/sale/cedar-vest-1513",
+   "title": "Cedar Vest 1513",
+   "type": "product",
+   "legacy_id": 1513
+  },
+  {
+   "path": "/shop/running/heavy-vest-1514",
+   "title": "Heavy Vest 1514",
+   "type": "product",
+   "legacy_id": 1514
+  },
+  {
+   "path": "/shop/bags/frost-wallet-1515",
+   "title": "Frost Wallet 1515",
+   "type": "product",
+   "legacy_id": 1515
+  },
+  {
+   "path": "/shop/boots/urban-walker-1516",
+   "title": "Urban Walker 1516",
+   "type": "product",
+   "legacy_id": 1516
+  },
+  {
+   "path": "/shop/accessories/meadow-belt-1517",
+   "title": "Meadow Belt 1517",
+   "type": "product",
+   "legacy_id": 1517
+  },
+  {
+   "path": "/shop/kids-shoes/trail-sneaker-1518",
+   "title": "Trail Sneaker 1518",
+   "type": "product",
+   "legacy_id": 1518
+  },
+  {
+   "path": "/shop/bags/coastal-sneaker-1519",
+   "title": "Coastal Sneaker 1519",
+   "type": "product",
+   "legacy_id": 1519
+  },
+  {
+   "path": "/shop/womens-shoes/quiet-belt-1520",
+   "title": "Quiet Belt 1520",
+   "type": "product",
+   "legacy_id": 1520
+  },
+  {
+   "path": "/shop/kids-shoes/meadow-walker-1521",
+   "title": "Meadow Walker 1521",
+   "type": "product",
+   "legacy_id": 1521
+  },
+  {
+   "path": "/shop/running/meadow-sandal-1522",
+   "title": "Meadow Sandal 1522",
+   "type": "product",
+   "legacy_id": 1522
+  },
+  {
+   "path": "/shop/sandals/classic-runner-1523",
+   "title": "Classic Runner 1523",
+   "type": "product",
+   "legacy_id": 1523
+  },
+  {
+   "path": "/shop/womens-shoes/river-jacket-1524",
+   "title": "River Jacket 1524",
+   "type": "product",
+   "legacy_id": 1524
+  },
+  {
+   "path": "/shop/boots/river-scarf-1525",
+   "title": "River Scarf 1525",
+   "type": "product",
+   "legacy_id": 1525
+  },
+  {
+   "path": "/shop/boots/ember-walker-1526",
+   "title": "Ember Walker 1526",
+   "type": "product",
+   "legacy_id": 1526
+  },
+  {
+   "path": "/shop/backpacks/river-sock-1527",
+   "title": "River Sock 1527",
+   "type": "product",
+   "legacy_id": 1527
+  },
+  {
+   "path": "/shop/kids-shoes/swift-pack-1528",
+   "title": "Swift Pack 1528",
+   "type": "product",
+   "legacy_id": 1528
+  },
+  {
+   "path": "/shop/mens-shoes/ember-sandal-1529",
+   "title": "Ember Sandal 1529",
+   "type": "product",
+   "legacy_id": 1529
+  },
+  {
+   "path": "/shop/bags/quiet-cap-1530",
+   "title": "Quiet Cap 1530",
+   "type": "product",
+   "legacy_id": 1530
+  },
+  {
+   "path": "/shop/socks/harbor-vest-1531",
+   "title": "Harbor Vest 1531",
+   "type": "product",
+   "legacy_id": 1531
+  },
+  {
+   "path": "/shop/socks/light-sneaker-1532",
+   "title": "Light Sneaker 1532",
+   "type": "product",
+   "legacy_id": 1532
+  },
+  {
+   "path": "/shop/backpacks/coastal-scarf-1533",
+   "title": "Coastal Scarf 1533",
+   "type": "product",
+   "legacy_id": 1533
+  },
+  {
+   "path": "/shop/running/river-sandal-1534",
+   "title": "River Sandal 1534",
+   "type": "product",
+   "legacy_id": 1534
+  },
+  {
+   "path": "/shop/backpacks/coastal-mule-1535",
+   "title": "Coastal Mule 1535",
+   "type": "product",
+   "legacy_id": 1535
+  },
+  {
+   "path": "/shop/bags/river-sandal-1536",
+   "title": "River Sandal 1536",
+   "type": "product",
+   "legacy_id": 1536
+  },
+  {
+   "path": "/shop/running/ember-glove-1537",
+   "title": "Ember Glove 1537",
+   "type": "product",
+   "legacy_id": 1537
+  },
+  {
+   "path": "/shop/sandals/classic-cap-1538",
+   "title": "Classic Cap 1538",
+   "type": "product",
+   "legacy_id": 1538
+  },
+  {
+   "path": "/shop/kids-shoes/meadow-pack-1539",
+   "title": "Meadow Pack 1539",
+   "type": "product",
+   "legacy_id": 1539
+  },
+  {
+   "path": "/shop/sale/swift-runner-1540",
+   "title": "Swift Runner 1540",
+   "type": "product",
+   "legacy_id": 1540
+  },
+  {
+   "path": "/shop/mens-shoes/maple-clog-1541",
+   "title": "Maple Clog 1541",
+   "type": "product",
+   "legacy_id": 1541
+  },
+  {
+   "path": "/shop/running/alpine-loafer-1542",
+   "title": "Alpine Loafer 1542",
+   "type": "product",
+   "legacy_id": 1542
+  },
+  {
+   "path": "/shop/sale/frost-glove-1543",
+   "title": "Frost Glove 1543",
+   "type": "product",
+   "legacy_id": 1543
+  },
+  {
+   "path": "/shop/running/classic-glove-1544",
+   "title": "Classic Glove 1544",
+   "type": "product",
+   "legacy_id": 1544
+  },
+  {
+   "path": "/shop/bags/coastal-loafer-1545",
+   "title": "Coastal Loafer 1545",
+   "type": "product",
+   "legacy_id": 1545
+  },
+  {
+   "path": "/shop/backpacks/classic-wallet-1546",
+   "title": "Classic Wallet 1546",
+   "type": "product",
+   "legacy_id": 1546
+  },
+  {
+   "path": "/shop/bags/swift-vest-1547",
+   "title": "Swift Vest 1547",
+   "type": "product",
+   "legacy_id": 1547
+  },
+  {
+   "path": "/shop/backpacks/summit-cap-1548",
+   "title": "Summit Cap 1548",
+   "type": "product",
+   "legacy_id": 1548
+  },
+  {
+   "path": "/shop/kids-shoes/coastal-sock-1549",
+   "title": "Coastal Sock 1549",
+   "type": "product",
+   "legacy_id": 1549
+  },
+  {
+   "path": "/shop/backpacks/river-pack-1550",
+   "title": "River Pack 1550",
+   "type": "product",
+   "legacy_id": 1550
+  },
+  {
+   "path": "/shop/sale/heavy-glove-1551",
+   "title": "Heavy Glove 1551",
+   "type": "product",
+   "legacy_id": 1551
+  },
+  {
+   "path": "/shop/womens-shoes/bold-sneaker-1552",
+   "title": "Bold Sneaker 1552",
+   "type": "product",
+   "legacy_id": 1552
+  },
+  {
+   "path": "/shop/kids-shoes/summit-bottle-1553",
+   "title": "Summit Bottle 1553",
+   "type": "product",
+   "legacy_id": 1553
+  },
+  {
+   "path": "/shop/boots/maple-clog-1554",
+   "title": "Maple Clog 1554",
+   "type": "product",
+   "legacy_id": 1554
+  },
+  {
+   "path": "/shop/mens-shoes/frost-cap-1555",
+   "title": "Frost Cap 1555",
+   "type": "product",
+   "legacy_id": 1555
+  },
+  {
+   "path": "/shop/sandals/river-boot-1556",
+   "title": "River Boot 1556",
+   "type": "product",
+   "legacy_id": 1556
+  },
+  {
+   "path": "/shop/boots/urban-wallet-1557",
+   "title": "Urban Wallet 1557",
+   "type": "product",
+   "legacy_id": 1557
+  },
+  {
+   "path": "/shop/backpacks/swift-wallet-1558",
+   "title": "Swift Wallet 1558",
+   "type": "product",
+   "legacy_id": 1558
+  },
+  {
+   "path": "/shop/sandals/alpine-vest-1559",
+   "title": "Alpine Vest 1559",
+   "type": "product",
+   "legacy_id": 1559
+  },
+  {
+   "path": "/shop/mens-shoes/coastal-loafer-1560",
+   "title": "Coastal Loafer 1560",
+   "type": "product",
+   "legacy_id": 1560
+  },
+  {
+   "path": "/journal/coastal-tote-story-35",
+   "title": "Coastal Tote Story 35",
+   "type": "post"
+  },
+  {
+   "path": "/journal/river-cap-story-93",
+   "title": "River Cap Story 93",
+   "type": "post"
+  },
+  {
+   "path": "/journal/heavy-runner-review-84",
+   "title": "Heavy Runner Review 84",
+   "type": "post"
+  },
+  {
+   "path": "/journal/light-belt-care-44",
+   "title": "Light Belt Care 44",
+   "type": "post"
+  },
+  {
+   "path": "/journal/harbor-belt-care-95",
+   "title": "Harbor Belt Care 95",
+   "type": "post"
+  },
+  {
+   "path": "/journal/river-wallet-care-27",
+   "title": "River Wallet Care 27",
+   "type": "post"
+  },
+  {
+   "path": "/journal/swift-tote-care-25",
+   "title": "Swift Tote Care 25",
+   "type": "post"
+  },
+  {
+   "path": "/journal/swift-pack-notes-55",
+   "title": "Swift Pack Notes 55",
+   "type": "post"
+  },
+  {
+   "path": "/journal/frost-boot-review-52",
+   "title": "Frost Boot Review 52",
+   "type": "post"
+  },
+  {
+   "path": "/journal/trail-mule-review-31",
+   "title": "Trail Mule Review 31",
+   "type": "post"
+  },
+  {
+   "path": "/journal/meadow-loafer-notes-66",
+   "title": "Meadow Loafer Notes 66",
+   "type": "post"
+  },
+  {
+   "path": "/journal/alpine-sock-review-89",
+   "title": "Alpine Sock Review 89",
+   "type": "post"
+  },
+  {
+   "path": "/journal/harbor-sandal-tips-59",
+   "title": "Harbor Sandal Tips 59",
+   "type": "post"
+  },
+  {
+   "path": "/journal/quiet-mule-notes-28",
+   "title": "Quiet Mule Notes 28",
+   "type": "post"
+  },
+  {
+   "path": "/journal/cedar-tote-guide-81",
+   "title": "Cedar Tote Guide 81",
+   "type": "post"
+  },
+  {
+   "path": "/journal/coastal-vest-review-25",
+   "title": "Coastal Vest Review 25",
+   "type": "post"
+  },
+  {
+   "path": "/journal/light-scarf-guide-44",
+   "title": "Light Scarf Guide 44",
+   "type": "post"
+  },
+  {
+   "path": "/journal/light-belt-care-61",
+   "title": "Light Belt Care 61",
+   "type": "post"
+  },
+  {
+   "path": "/journal/coastal-scarf-story-20",
+   "title": "Coastal Scarf Story 20",
+   "type": "post"
+  },
+  {
+   "path": "/journal/maple-pack-notes-80",
+   "title": "Maple Pack Notes 80",
+   "type": "post"
+  },
+  {
+   "path": "/journal/coastal-mule-guide-29",
+   "title": "Coastal Mule Guide 29",
+   "type": "post"
+  },
+  {
+   "path": "/journal/urban-runner-notes-95",
+   "title": "Urban Runner Notes 95",
+   "type": "post"
+  },
+  {
+   "path": "/journal/urban-runner-story-53",
+   "title": "Urban Runner Story 53",
+   "type": "post"
+  },
+  {
+   "path": "/journal/maple-sandal-story-62",
+   "title": "Maple Sandal Story 62",
+   "type": "post"
+  },
+  {
+   "path": "/journal/maple-walker-review-54",
+   "title": "Maple Walker Review 54",
+   "type": "post"
+  },
+  {
+   "path": "/journal/frost-wallet-tips-17",
+   "title": "Frost Wallet Tips 17",
+   "type": "post"
+  },
+  {
+   "path": "/journal/quiet-mule-tips-94",
+   "title": "Quiet Mule Tips 94",
+   "type": "post"
+  },
+  {
+   "path": "/journal/coastal-belt-story-47",
+   "title": "Coastal Belt Story 47",
+   "type": "post"
+  },
+  {
+   "path": "/journal/bold-jacket-tips-16",
+   "title": "Bold Jacket Tips 16",
+   "type": "post"
+  },
+  {
+   "path": "/journal/heavy-runner-story-78",
+   "title": "Heavy Runner Story 78",
+   "type": "post"
+  },
+  {
+   "path": "/journal/classic-loafer-notes-55",
+   "title": "Classic Loafer Notes 55",
+   "type": "post"
+  },
+  {
+   "path": "/journal/trail-mule-notes-18",
+   "title": "Trail Mule Notes 18",
+   "type": "post"
+  },
+  {
+   "path": "/journal/ember-jacket-guide-36",
+   "title": "Ember Jacket Guide 36",
+   "type": "post"
+  },
+  {
+   "path": "/journal/urban-glove-guide-77",
+   "title": "Urban Glove Guide 77",
+   "type": "post"
+  },
+  {
+   "path": "/journal/coastal-sock-care-73",
+   "title": "Coastal Sock Care 73",
+   "type": "post"
+  },
+  {
+   "path": "/journal/river-cap-tips-95",
+   "title": "River Cap Tips 95",
+   "type": "post"
+  },
+  {
+   "path": "/journal/classic-vest-review-62",
+   "title": "Classic Vest Review 62",
+   "type": "post"
+  },
+  {
+   "path": "/journal/coastal-runner-guide-83",
+   "title": "Coastal Runner Guide 83",
+   "type": "post"
+  },
+  {
+   "path": "/journal/light-sock-notes-59",
+   "title": "Light Sock Notes 59",
+   "type": "post"
+  },
+  {
+   "path": "/journal/meadow-sneaker-care-45",
+   "title": "Meadow Sneaker Care 45",
+   "type": "post"
+  },
+  {
+   "path": "/journal/meadow-jacket-notes-49",
+   "title": "Meadow Jacket Notes 49",
+   "type": "post"
+  },
+  {
+   "path": "/journal/coastal-loafer-care-51",
+   "title": "Coastal Loafer Care 51",
+   "type": "post"
+  },
+  {
+   "path": "/journal/classic-belt-notes-37",
+   "title": "Classic Belt Notes 37",
+   "type": "post"
+  },
+  {
+   "path": "/journal/heavy-pack-guide-26",
+   "title": "Heavy Pack Guide 26",
+   "type": "post"
+  },
+  {
+   "path": "/journal/frost-cap-care-36",
+   "title": "Frost Cap Care 36",
+   "type": "post"
+  },
+  {
+   "path": "/journal/heavy-glove-guide-29",
+   "title": "Heavy Glove Guide 29",
+   "type": "post"
+  },
+  {
+   "path": "/journal/light-glove-notes-33",
+   "title": "Light Glove Notes 33",
+   "type": "post"
+  },
+  {
+   "path": "/journal/harbor-runner-guide-61",
+   "title": "Harbor Runner Guide 61",
+   "type": "post"
+  },
+  {
+   "path": "/journal/ember-walker-review-22",
+   "title": "Ember Walker Review 22",
+   "type": "post"
+  },
+  {
+   "path": "/journal/summit-mule-story-12",
+   "title": "Summit Mule Story 12",
+   "type": "post"
+  },
+  {
+   "path": "/journal/heavy-scarf-guide-85",
+   "title": "Heavy Scarf Guide 85",
+   "type": "post"
+  },
+  {
+   "path": "/journal/classic-clog-notes-65",
+   "title": "Classic Clog Notes 65",
+   "type": "post"
+  },
+  {
+   "path": "/journal/maple-sock-review-62",
+   "title": "Maple Sock Review 62",
+   "type": "post"
+  },
+  {
+   "path": "/journal/heavy-belt-guide-96",
+   "title": "Heavy Belt Guide 96",
+   "type": "post"
+  },
+  {
+   "path": "/journal/river-scarf-story-55",
+   "title": "River Scarf Story 55",
+   "type": "post"
+  },
+  {
+   "path": "/journal/ember-runner-story-91",
+   "title": "Ember Runner Story 91",
+   "type": "post"
+  },
+  {
+   "path": "/journal/river-walker-story-88",
+   "title": "River Walker Story 88",
+   "type": "post"
+  },
+  {
+   "path": "/journal/meadow-jacket-care-90",
+   "title": "Meadow Jacket Care 90",
+   "type": "post"
+  },
+  {
+   "path": "/journal/harbor-sneaker-tips-24",
+   "title": "Harbor Sneaker Tips 24",
+   "type": "post"
+  },
+  {
+   "path": "/journal/classic-jacket-review-95",
+   "title": "Classic Jacket Review 95",
+   "type": "post"
+  },
+  {
+   "path": "/journal/cedar-bottle-review-74",
+   "title": "Cedar Bottle Review 74",
+   "type": "post"
+  },
+  {
+   "path": "/journal/bold-wallet-tips-79",
+   "title": "Bold Wallet Tips 79",
+   "type": "post"
+  },
+  {
+   "path": "/journal/swift-sneaker-guide-77",
+   "title": "Swift Sneaker Guide 77",
+   "type": "post"
+  },
+  {
+   "path": "/journal/cedar-jacket-notes-85",
+   "title": "Cedar Jacket Notes 85",
+   "type": "post"
+  },
+  {
+   "path": "/journal/swift-walker-notes-29",
+   "title": "Swift Walker Notes 29",
+   "type": "post"
+  },
+  {
+   "path": "/journal/frost-jacket-notes-42",
+   "title": "Frost Jacket Notes 42",
+   "type": "post"
+  },
+  {
+   "path": "/journal/summit-pack-care-70",
+   "title": "Summit Pack Care 70",
+   "type": "post"
+  },
+  {
+   "path": "/journal/frost-wallet-guide-26",
+   "title": "Frost Wallet Guide 26",
+   "type": "post"
+  },
+  {
+   "path": "/journal/maple-boot-story-33",
+   "title": "Maple Boot Story 33",
+   "type": "post"
+  },
+  {
+   "path": "/journal/light-boot-guide-75",
+   "title": "Light Boot Guide 75",
+   "type": "post"
+  },
+  {
+   "path": "/journal/coastal-belt-guide-33",
+   "title": "Coastal Belt Guide 33",
+   "type": "post"
+  },
+  {
+   "path": "/journal/swift-scarf-notes-76",
+   "title": "Swift Scarf Notes 76",
+   "type": "post"
+  },
+  {
+   "path": "/journal/meadow-jacket-story-78",
+   "title": "Meadow Jacket Story 78",
+   "type": "post"
+  },
+  {
+   "path": "/journal/trail-bottle-story-72",
+   "title": "Trail Bottle Story 72",
+   "type": "post"
+  },
+  {
+   "path": "/journal/coastal-sock-guide-23",
+   "title": "Coastal Sock Guide 23",
+   "type": "post"
+  },
+  {
+   "path": "/journal/frost-jacket-review-40",
+   "title": "Frost Jacket Review 40",
+   "type": "post"
+  },
+  {
+   "path": "/journal/urban-vest-guide-80",
+   "title": "Urban Vest Guide 80",
+   "type": "post"
+  },
+  {
+   "path": "/journal/urban-sandal-notes-32",
+   "title": "Urban Sandal Notes 32",
+   "type": "post"
+  },
+  {
+   "path": "/journal/classic-scarf-guide-54",
+   "title": "Classic Scarf Guide 54",
+   "type": "post"
+  },
+  {
+   "path": "/journal/bold-cap-guide-63",
+   "title": "Bold Cap Guide 63",
+   "type": "post"
+  },
+  {
+   "path": "/journal/heavy-wallet-guide-97",
+   "title": "Heavy Wallet Guide 97",
+   "type": "post"
+  },
+  {
+   "path": "/journal/cedar-vest-guide-21",
+   "title": "Cedar Vest Guide 21",
+   "type": "post"
+  },
+  {
+   "path": "/journal/quiet-mule-care-50",
+   "title": "Quiet Mule Care 50",
+   "type": "post"
+  },
+  {
+   "path": "/journal/quiet-mule-care-65",
+   "title": "Quiet Mule Care 65",
+   "type": "post"
+  },
+  {
+   "path": "/journal/river-runner-notes-99",
+   "title": "River Runner Notes 99",
+   "type": "post"
+  },
+  {
+   "path": "/journal/summit-belt-care-87",
+   "title": "Summit Belt Care 87",
+   "type": "post"
+  },
+  {
+   "path": "/journal/quiet-pack-story-26",
+   "title": "Quiet Pack Story 26",
+   "type": "post"
+  },
+  {
+   "path": "/journal/heavy-clog-review-15",
+   "title": "Heavy Clog Review 15",
+   "type": "post"
+  },
+  {
+   "path": "/journal/light-belt-guide-43",
+   "title": "Light Belt Guide 43",
+   "type": "post"
+  },
+  {
+   "path": "/journal/meadow-glove-notes-35",
+   "title": "Meadow Glove Notes 35",
+   "type": "post"
+  },
+  {
+   "path": "/journal/trail-loafer-care-36",
+   "title": "Trail Loafer Care 36",
+   "type": "post"
+  },
+  {
+   "path": "/journal/meadow-cap-review-35",
+   "title": "Meadow Cap Review 35",
+   "type": "post"
+  },
+  {
+   "path": "/journal/light-loafer-care-44",
+   "title": "Light Loafer Care 44",
+   "type": "post"
+  },
+  {
+   "path": "/journal/harbor-glove-tips-62",
+   "title": "Harbor Glove Tips 62",
+   "type": "post"
+  },
+  {
+   "path": "/journal/coastal-jacket-story-74",
+   "title": "Coastal Jacket Story 74",
+   "type": "post"
+  },
+  {
+   "path": "/journal/classic-boot-notes-75",
+   "title": "Classic Boot Notes 75",
+   "type": "post"
+  },
+  {
+   "path": "/journal/harbor-sock-review-84",
+   "title": "Harbor Sock Review 84",
+   "type": "post"
+  },
+  {
+   "path": "/journal/classic-cap-guide-46",
+   "title": "Classic Cap Guide 46",
+   "type": "post"
+  },
+  {
+   "path": "/journal/urban-jacket-story-71",
+   "title": "Urban Jacket Story 71",
+   "type": "post"
+  },
+  {
+   "path": "/journal/river-pack-care-62",
+   "title": "River Pack Care 62",
+   "type": "post"
+  },
+  {
+   "path": "/journal/bold-jacket-care-18",
+   "title": "Bold Jacket Care 18",
+   "type": "post"
+  },
+  {
+   "path": "/journal/meadow-bottle-notes-46",
+   "title": "Meadow Bottle Notes 46",
+   "type": "post"
+  },
+  {
+   "path": "/journal/cedar-belt-notes-94",
+   "title": "Cedar Belt Notes 94",
+   "type": "post"
+  },
+  {
+   "path": "/journal/trail-sock-guide-62",
+   "title": "Trail Sock Guide 62",
+   "type": "post"
+  },
+  {
+   "path": "/journal/meadow-sandal-tips-42",
+   "title": "Meadow Sandal Tips 42",
+   "type": "post"
+  },
+  {
+   "path": "/journal/river-bottle-notes-53",
+   "title": "River Bottle Notes 53",
+   "type": "post"
+  },
+  {
+   "path": "/journal/classic-clog-guide-79",
+   "title": "Classic Clog Guide 79",
+   "type": "post"
+  },
+  {
+   "path": "/journal/classic-jacket-story-21",
+   "title": "Classic Jacket Story 21",
+   "type": "post"
+  },
+  {
+   "path": "/journal/meadow-runner-notes-13",
+   "title": "Meadow Runner Notes 13",
+   "type": "post"
+  },
+  {
+   "path": "/journal/meadow-runner-care-91",
+   "title": "Meadow Runner Care 91",
+   "type": "post"
+  },
+  {
+   "path": "/journal/light-vest-guide-56",
+   "title": "Light Vest Guide 56",
+   "type": "post"
+  },
+  {
+   "path": "/journal/heavy-jacket-tips-50",
+   "title": "Heavy Jacket Tips 50",
+   "type": "post"
+  },
+  {
+   "path": "/journal/maple-walker-story-12",
+   "title": "Maple Walker Story 12",
+   "type": "post"
+  },
+  {
+   "path": "/journal/river-bottle-story-93",
+   "title": "River Bottle Story 93",
+   "type": "post"
+  },
+  {
+   "path": "/journal/frost-boot-guide-18",
+   "title": "Frost Boot Guide 18",
+   "type": "post"
+  },
+  {
+   "path": "/journal/cedar-wallet-care-37",
+   "title": "Cedar Wallet Care 37",
+   "type": "post"
+  },
+  {
+   "path": "/journal/ember-clog-story-73",
+   "title": "Ember Clog Story 73",
+   "type": "post"
+  },
+  {
+   "path": "/journal/meadow-sandal-tips-60",
+   "title": "Meadow Sandal Tips 60",
+   "type": "post"
+  },
+  {
+   "path": "/journal/classic-loafer-guide-31",
+   "title": "Classic Loafer Guide 31",
+   "type": "post"
+  },
+  {
+   "path": "/journal/coastal-vest-guide-65",
+   "title": "Coastal Vest Guide 65",
+   "type": "post"
+  },
+  {
+   "path": "/journal/cedar-sandal-guide-57",
+   "title": "Cedar Sandal Guide 57",
+   "type": "post"
+  },
+  {
+   "path": "/journal/meadow-runner-guide-54",
+   "title": "Meadow Runner Guide 54",
+   "type": "post"
+  },
+  {
+   "path": "/journal/harbor-mule-tips-78",
+   "title": "Harbor Mule Tips 78",
+   "type": "post"
+  },
+  {
+   "path": "/journal/classic-boot-notes-74",
+   "title": "Classic Boot Notes 74",
+   "type": "post"
+  },
+  {
+   "path": "/journal/classic-loafer-tips-40",
+   "title": "Classic Loafer Tips 40",
+   "type": "post"
+  },
+  {
+   "path": "/journal/light-loafer-tips-75",
+   "title": "Light Loafer Tips 75",
+   "type": "post"
+  },
+  {
+   "path": "/journal/alpine-cap-notes-41",
+   "title": "Alpine Cap Notes 41",
+   "type": "post"
+  },
+  {
+   "path": "/journal/bold-clog-review-69",
+   "title": "Bold Clog Review 69",
+   "type": "post"
+  },
+  {
+   "path": "/journal/swift-pack-tips-67",
+   "title": "Swift Pack Tips 67",
+   "type": "post"
+  },
+  {
+   "path": "/journal/heavy-mule-guide-68",
+   "title": "Heavy Mule Guide 68",
+   "type": "post"
+  },
+  {
+   "path": "/journal/light-boot-tips-29",
+   "title": "Light Boot Tips 29",
+   "type": "post"
+  },
+  {
+   "path": "/journal/light-clog-tips-32",
+   "title": "Light Clog Tips 32",
+   "type": "post"
+  },
+  {
+   "path": "/journal/harbor-boot-review-11",
+   "title": "Harbor Boot Review 11",
+   "type": "post"
+  },
+  {
+   "path": "/journal/bold-sandal-guide-58",
+   "title": "Bold Sandal Guide 58",
+   "type": "post"
+  },
+  {
+   "path": "/journal/heavy-cap-tips-89",
+   "title": "Heavy Cap Tips 89",
+   "type": "post"
+  },
+  {
+   "path": "/journal/trail-wallet-guide-73",
+   "title": "Trail Wallet Guide 73",
+   "type": "post"
+  },
+  {
+   "path": "/journal/alpine-mule-care-15",
+   "title": "Alpine Mule Care 15",
+   "type": "post"
+  },
+  {
+   "path": "/journal/river-bottle-notes-20",
+   "title": "River Bottle Notes 20",
+   "type": "post"
+  },
+  {
+   "path": "/journal/quiet-belt-tips-24",
+   "title": "Quiet Belt Tips 24",
+   "type": "post"
+  },
+  {
+   "path": "/journal/harbor-scarf-review-36",
+   "title": "Harbor Scarf Review 36",
+   "type": "post"
+  },
+  {
+   "path": "/journal/frost-sandal-tips-74",
+   "title": "Frost Sandal Tips 74",
+   "type": "post"
+  },
+  {
+   "path": "/journal/classic-wallet-care-48",
+   "title": "Classic Wallet Care 48",
+   "type": "post"
+  },
+  {
+   "path": "/journal/coastal-belt-story-57",
+   "title": "Coastal Belt Story 57",
+   "type": "post"
+  },
+  {
+   "path": "/journal/urban-bottle-review-59",
+   "title": "Urban Bottle Review 59",
+   "type": "post"
+  },
+  {
+   "path": "/journal/meadow-bottle-notes-67",
+   "title": "Meadow Bottle Notes 67",
+   "type": "post"
+  },
+  {
+   "path": "/journal/classic-walker-notes-77",
+   "title": "Classic Walker Notes 77",
+   "type": "post"
+  },
+  {
+   "path": "/journal/swift-tote-tips-58",
+   "title": "Swift Tote Tips 58",
+   "type": "post"
+  },
+  {
+   "path": "/journal/frost-scarf-review-38",
+   "title": "Frost Scarf Review 38",
+   "type": "post"
+  },
+  {
+   "path": "/journal/classic-glove-guide-50",
+   "title": "Classic Glove Guide 50",
+   "type": "post"
+  },
+  {
+   "path": "/journal/meadow-vest-story-76",
+   "title": "Meadow Vest Story 76",
+   "type": "post"
+  },
+  {
+   "path": "/journal/ember-vest-care-11",
+   "title": "Ember Vest Care 11",
+   "type": "post"
+  },
+  {
+   "path": "/journal/meadow-bottle-tips-23",
+   "title": "Meadow Bottle Tips 23",
+   "type": "post"
+  },
+  {
+   "path": "/journal/trail-clog-notes-41",
+   "title": "Trail Clog Notes 41",
+   "type": "post"
+  },
+  {
+   "path": "/journal/meadow-glove-notes-36",
+   "title": "Meadow Glove Notes 36",
+   "type": "post"
+  },
+  {
+   "path": "/journal/swift-scarf-story-73",
+   "title": "Swift Scarf Story 73",
+   "type": "post"
+  },
+  {
+   "path": "/journal/classic-sneaker-notes-16",
+   "title": "Classic Sneaker Notes 16",
+   "type": "post"
+  },
+  {
+   "path": "/journal/urban-pack-notes-85",
+   "title": "Urban Pack Notes 85",
+   "type": "post"
+  },
+  {
+   "path": "/journal/coastal-bottle-care-57",
+   "title": "Coastal Bottle Care 57",
+   "type": "post"
+  },
+  {
+   "path": "/journal/river-loafer-notes-83",
+   "title": "River Loafer Notes 83",
+   "type": "post"
+  },
+  {
+   "path": "/journal/classic-loafer-review-38",
+   "title": "Classic Loafer Review 38",
+   "type": "post"
+  },
+  {
+   "path": "/journal/coastal-scarf-guide-50",
+   "title": "Coastal Scarf Guide 50",
+   "type": "post"
+  },
+  {
+   "path": "/journal/light-sandal-notes-92",
+   "title": "Light Sandal Notes 92",
+   "type": "post"
+  },
+  {
+   "path": "/journal/alpine-walker-review-16",
+   "title": "Alpine Walker Review 16",
+   "type": "post"
+  },
+  {
+   "path": "/journal/river-loafer-tips-27",
+   "title": "River Loafer Tips 27",
+   "type": "post"
+  },
+  {
+   "path": "/journal/summit-runner-tips-97",
+   "title": "Summit Runner Tips 97",
+   "type": "post"
+  },
+  {
+   "path": "/journal/quiet-clog-tips-10",
+   "title": "Quiet Clog Tips 10",
+   "type": "post"
+  },
+  {
+   "path": "/journal/maple-bottle-notes-96",
+   "title": "Maple Bottle Notes 96",
+   "type": "post"
+  },
+  {
+   "path": "/journal/urban-tote-guide-66",
+   "title": "Urban Tote Guide 66",
+   "type": "post"
+  },
+  {
+   "path": "/journal/light-wallet-review-96",
+   "title": "Light Wallet Review 96",
+   "type": "post"
+  },
+  {
+   "path": "/journal/harbor-boot-review-50",
+   "title": "Harbor Boot Review 50",
+   "type": "post"
+  },
+  {
+   "path": "/journal/urban-boot-notes-95",
+   "title": "Urban Boot Notes 95",
+   "type": "post"
+  },
+  {
+   "path": "/journal/frost-boot-care-25",
+   "title": "Frost Boot Care 25",
+   "type": "post"
+  },
+  {
+   "path": "/journal/river-cap-care-93",
+   "title": "River Cap Care 93",
+   "type": "post"
+  },
+  {
+   "path": "/journal/frost-boot-story-22",
+   "title": "Frost Boot Story 22",
+   "type": "post"
+  },
+  {
+   "path": "/journal/harbor-scarf-tips-27",
+   "title": "Harbor Scarf Tips 27",
+   "type": "post"
+  },
+  {
+   "path": "/journal/classic-sandal-notes-70",
+   "title": "Classic Sandal Notes 70",
+   "type": "post"
+  },
+  {
+   "path": "/journal/harbor-walker-review-58",
+   "title": "Harbor Walker Review 58",
+   "type": "post"
+  },
+  {
+   "path": "/journal/quiet-vest-review-65",
+   "title": "Quiet Vest Review 65",
+   "type": "post"
+  },
+  {
+   "path": "/journal/river-sneaker-review-23",
+   "title": "River Sneaker Review 23",
+   "type": "post"
+  },
+  {
+   "path": "/journal/frost-tote-tips-51",
+   "title": "Frost Tote Tips 51",
+   "type": "post"
+  },
+  {
+   "path": "/journal/quiet-runner-notes-30",
+   "title": "Quiet Runner Notes 30",
+   "type": "post"
+  },
+  {
+   "path": "/journal/meadow-wallet-tips-76",
+   "title": "Meadow Wallet Tips 76",
+   "type": "post"
+  },
+  {
+   "path": "/journal/river-jacket-tips-85",
+   "title": "River Jacket Tips 85",
+   "type": "post"
+  },
+  {
+   "path": "/journal/cedar-glove-tips-28",
+   "title": "Cedar Glove Tips 28",
+   "type": "post"
+  },
+  {
+   "path": "/journal/maple-wallet-notes-21",
+   "title": "Maple Wallet Notes 21",
+   "type": "post"
+  },
+  {
+   "path": "/journal/maple-sock-care-43",
+   "title": "Maple Sock Care 43",
+   "type": "post"
+  },
+  {
+   "path": "/journal/meadow-bottle-tips-15",
+   "title": "Meadow Bottle Tips 15",
+   "type": "post"
+  },
+  {
+   "path": "/journal/coastal-loafer-notes-58",
+   "title": "Coastal Loafer Notes 58",
+   "type": "post"
+  },
+  {
+   "path": "/journal/bold-pack-review-89",
+   "title": "Bold Pack Review 89",
+   "type": "post"
+  },
+  {
+   "path": "/journal/urban-mule-story-62",
+   "title": "Urban Mule Story 62",
+   "type": "post"
+  },
+  {
+   "path": "/journal/ember-jacket-review-72",
+   "title": "Ember Jacket Review 72",
+   "type": "post"
+  },
+  {
+   "path": "/journal/classic-sock-story-89",
+   "title": "Classic Sock Story 89",
+   "type": "post"
+  },
+  {
+   "path": "/journal/classic-cap-tips-29",
+   "title": "Classic Cap Tips 29",
+   "type": "post"
+  },
+  {
+   "path": "/journal/swift-glove-tips-30",
+   "title": "Swift Glove Tips 30",
+   "type": "post"
+  },
+  {
+   "path": "/journal/frost-vest-notes-72",
+   "title": "Frost Vest Notes 72",
+   "type": "post"
+  },
+  {
+   "path": "/journal/light-jacket-notes-48",
+   "title": "Light Jacket Notes 48",
+   "type": "post"
+  },
+  {
+   "path": "/journal/classic-sock-story-37",
+   "title": "Classic Sock Story 37",
+   "type": "post"
+  },
+  {
+   "path": "/journal/quiet-mule-care-88",
+   "title": "Quiet Mule Care 88",
+   "type": "post"
+  },
+  {
+   "path": "/journal/meadow-boot-story-34",
+   "title": "Meadow Boot Story 34",
+   "type": "post"
+  },
+  {
+   "path": "/journal/heavy-glove-care-51",
+   "title": "Heavy Glove Care 51",
+   "type": "post"
+  },
+  {
+   "path": "/journal/meadow-boot-care-47",
+   "title": "Meadow Boot Care 47",
+   "type": "post"
+  },
+  {
+   "path": "/journal/coastal-boot-story-55",
+   "title": "Coastal Boot Story 55",
+   "type": "post"
+  },
+  {
+   "path": "/journal/trail-tote-tips-42",
+   "title": "Trail Tote Tips 42",
+   "type": "post"
+  },
+  {
+   "path": "/journal/alpine-cap-notes-81",
+   "title": "Alpine Cap Notes 81",
+   "type": "post"
+  },
+  {
+   "path": "/journal/light-belt-review-19",
+   "title": "Light Belt Review 19",
+   "type": "post"
+  },
+  {
+   "path": "/journal/coastal-runner-notes-45",
+   "title": "Coastal Runner Notes 45",
+   "type": "post"
+  },
+  {
+   "path": "/journal/ember-sandal-review-30",
+   "title": "Ember Sandal Review 30",
+   "type": "post"
+  },
+  {
+   "path": "/journal/frost-sandal-tips-21",
+   "title": "Frost Sandal Tips 21",
+   "type": "post"
+  },
+  {
+   "path": "/journal/frost-tote-tips-94",
+   "title": "Frost Tote Tips 94",
+   "type": "post"
+  },
+  {
+   "path": "/journal/coastal-cap-guide-64",
+   "title": "Coastal Cap Guide 64",
+   "type": "post"
+  },
+  {
+   "path": "/journal/meadow-mule-story-71",
+   "title": "Meadow Mule Story 71",
+   "type": "post"
+  },
+  {
+   "path": "/journal/cedar-glove-notes-37",
+   "title": "Cedar Glove Notes 37",
+   "type": "post"
+  },
+  {
+   "path": "/journal/ember-belt-tips-54",
+   "title": "Ember Belt Tips 54",
+   "type": "post"
+  },
+  {
+   "path": "/journal/bold-loafer-tips-24",
+   "title": "Bold Loafer Tips 24",
+   "type": "post"
+  },
+  {
+   "path": "/journal/urban-cap-guide-23",
+   "title": "Urban Cap Guide 23",
+   "type": "post"
+  },
+  {
+   "path": "/journal/classic-pack-notes-49",
+   "title": "Classic Pack Notes 49",
+   "type": "post"
+  },
+  {
+   "path": "/journal/meadow-sandal-guide-95",
+   "title": "Meadow Sandal Guide 95",
+   "type": "post"
+  },
+  {
+   "path": "/journal/urban-sandal-guide-62",
+   "title": "Urban Sandal Guide 62",
+   "type": "post"
+  },
+  {
+   "path": "/journal/light-sneaker-tips-19",
+   "title": "Light Sneaker Tips 19",
+   "type": "post"
+  },
+  {
+   "path": "/journal/harbor-sneaker-care-33",
+   "title": "Harbor Sneaker Care 33",
+   "type": "post"
+  },
+  {
+   "path": "/journal/urban-sneaker-care-55",
+   "title": "Urban Sneaker Care 55",
+   "type": "post"
+  },
+  {
+   "path": "/journal/maple-pack-care-23",
+   "title": "Maple Pack Care 23",
+   "type": "post"
+  },
+  {
+   "path": "/journal/harbor-sandal-review-34",
+   "title": "Harbor Sandal Review 34",
+   "type": "post"
+  },
+  {
+   "path": "/journal/urban-vest-guide-81",
+   "title": "Urban Vest Guide 81",
+   "type": "post"
+  },
+  {
+   "path": "/journal/frost-loafer-story-48",
+   "title": "Frost Loafer Story 48",
+   "type": "post"
+  },
+  {
+   "path": "/journal/coastal-scarf-story-99",
+   "title": "Coastal Scarf Story 99",
+   "type": "post"
+  },
+  {
+   "path": "/journal/coastal-sandal-tips-29",
+   "title": "Coastal Sandal Tips 29",
+   "type": "post"
+  },
+  {
+   "path": "/journal/harbor-runner-tips-72",
+   "title": "Harbor Runner Tips 72",
+   "type": "post"
+  },
+  {
+   "path": "/journal/summit-tote-guide-76",
+   "title": "Summit Tote Guide 76",
+   "type": "post"
+  },
+  {
+   "path": "/journal/heavy-walker-guide-24",
+   "title": "Heavy Walker Guide 24",
+   "type": "post"
+  },
+  {
+   "path": "/journal/alpine-cap-guide-63",
+   "title": "Alpine Cap Guide 63",
+   "type": "post"
+  },
+  {
+   "path": "/journal/swift-sandal-story-98",
+   "title": "Swift Sandal Story 98",
+   "type": "post"
+  },
+  {
+   "path": "/journal/ember-clog-care-20",
+   "title": "Ember Clog Care 20",
+   "type": "post"
+  },
+  {
+   "path": "/journal/trail-glove-guide-37",
+   "title": "Trail Glove Guide 37",
+   "type": "post"
+  },
+  {
+   "path": "/journal/river-sock-review-54",
+   "title": "River Sock Review 54",
+   "type": "post"
+  },
+  {
+   "path": "/journal/summit-sock-notes-60",
+   "title": "Summit Sock Notes 60",
+   "type": "post"
+  },
+  {
+   "path": "/journal/trail-sock-notes-16",
+   "title": "Trail Sock Notes 16",
+   "type": "post"
+  },
+  {
+   "path": "/journal/meadow-sneaker-care-52",
+   "title": "Meadow Sneaker Care 52",
+   "type": "post"
+  },
+  {
+   "path": "/journal/ember-glove-review-93",
+   "title": "Ember Glove Review 93",
+   "type": "post"
+  },
+  {
+   "path": "/journal/bold-bottle-story-35",
+   "title": "Bold Bottle Story 35",
+   "type": "post"
+  },
+  {
+   "path": "/journal/light-pack-notes-67",
+   "title": "Light Pack Notes 67",
+   "type": "post"
+  },
+  {
+   "path": "/journal/maple-sock-notes-33",
+   "title": "Maple Sock Notes 33",
+   "type": "post"
+  },
+  {
+   "path": "/journal/bold-belt-tips-76",
+   "title": "Bold Belt Tips 76",
+   "type": "post"
+  },
+  {
+   "path": "/journal/coastal-clog-guide-33",
+   "title": "Coastal Clog Guide 33",
+   "type": "post"
+  },
+  {
+   "path": "/journal/alpine-sock-guide-48",
+   "title": "Alpine Sock Guide 48",
+   "type": "post"
+  },
+  {
+   "path": "/journal/ember-scarf-care-36",
+   "title": "Ember Scarf Care 36",
+   "type": "post"
+  },
+  {
+   "path": "/journal/swift-sock-tips-21",
+   "title": "Swift Sock Tips 21",
+   "type": "post"
+  },
+  {
+   "path": "/journal/urban-sneaker-story-66",
+   "title": "Urban Sneaker Story 66",
+   "type": "post"
+  },
+  {
+   "path": "/journal/quiet-walker-review-81",
+   "title": "Quiet Walker Review 81",
+   "type": "post"
+  },
+  {
+   "path": "/journal/light-glove-care-55",
+   "title": "Light Glove Care 55",
+   "type": "post"
+  },
+  {
+   "path": "/journal/urban-loafer-review-27",
+   "title": "Urban Loafer Review 27",
+   "type": "post"
+  },
+  {
+   "path": "/journal/harbor-sock-notes-36",
+   "title": "Harbor Sock Notes 36",
+   "type": "post"
+  },
+  {
+   "path": "/journal/river-cap-tips-85",
+   "title": "River Cap Tips 85",
+   "type": "post"
+  },
+  {
+   "path": "/journal/urban-vest-guide-16",
+   "title": "Urban Vest Guide 16",
+   "type": "post"
+  },
+  {
+   "path": "/journal/maple-walker-review-18",
+   "title": "Maple Walker Review 18",
+   "type": "post"
+  },
+  {
+   "path": "/journal/harbor-tote-story-18",
+   "title": "Harbor Tote Story 18",
+   "type": "post"
+  },
+  {
+   "path": "/journal/quiet-tote-review-38",
+   "title": "Quiet Tote Review 38",
+   "type": "post"
+  },
+  {
+   "path": "/journal/summit-scarf-story-27",
+   "title": "Summit Scarf Story 27",
+   "type": "post"
+  },
+  {
+   "path": "/journal/light-scarf-guide-34",
+   "title": "Light Scarf Guide 34",
+   "type": "post"
+  },
+  {
+   "path": "/journal/bold-sandal-care-96",
+   "title": "Bold Sandal Care 96",
+   "type": "post"
+  },
+  {
+   "path": "/journal/bold-jacket-notes-57",
+   "title": "Bold Jacket Notes 57",
+   "type": "post"
+  },
+  {
+   "path": "/journal/classic-belt-story-19",
+   "title": "Classic Belt Story 19",
+   "type": "post"
+  },
+  {
+   "path": "/journal/heavy-glove-care-16",
+   "title": "Heavy Glove Care 16",
+   "type": "post"
+  },
+  {
+   "path": "/journal/classic-cap-notes-33",
+   "title": "Classic Cap Notes 33",
+   "type": "post"
+  },
+  {
+   "path": "/journal/classic-belt-tips-76",
+   "title": "Classic Belt Tips 76",
+   "type": "post"
+  },
+  {
+   "path": "/journal/frost-clog-review-77",
+   "title": "Frost Clog Review 77",
+   "type": "post"
+  },
+  {
+   "path": "/journal/coastal-loafer-guide-93",
+   "title": "Coastal Loafer Guide 93",
+   "type": "post"
+  },
+  {
+   "path": "/journal/bold-runner-guide-49",
+   "title": "Bold Runner Guide 49",
+   "type": "post"
+  },
+  {
+   "path": "/journal/ember-tote-story-52",
+   "title": "Ember Tote Story 52",
+   "type": "post"
+  },
+  {
+   "path": "/journal/classic-cap-review-86",
+   "title": "Classic Cap Review 86",
+   "type": "post"
+  },
+  {
+   "path": "/journal/cedar-glove-tips-72",
+   "title": "Cedar Glove Tips 72",
+   "type": "post"
+  },
+  {
+   "path": "/journal/cedar-walker-story-28",
+   "title": "Cedar Walker Story 28",
+   "type": "post"
+  },
+  {
+   "path": "/journal/maple-runner-review-84",
+   "title": "Maple Runner Review 84",
+   "type": "post"
+  },
+  {
+   "path": "/journal/river-mule-guide-46",
+   "title": "River Mule Guide 46",
+   "type": "post"
+  },
+  {
+   "path": "/journal/heavy-walker-story-61",
+   "title": "Heavy Walker Story 61",
+   "type": "post"
+  },
+  {
+   "path": "/journal/quiet-runner-guide-38",
+   "title": "Quiet Runner Guide 38",
+   "type": "post"
+  },
+  {
+   "path": "/journal/harbor-vest-tips-93",
+   "title": "Harbor Vest Tips 93",
+   "type": "post"
+  },
+  {
+   "path": "/journal/urban-jacket-guide-33",
+   "title": "Urban Jacket Guide 33",
+   "type": "post"
+  },
+  {
+   "path": "/journal/summit-runner-story-48",
+   "title": "Summit Runner Story 48",
+   "type": "post"
+  },
+  {
+   "path": "/journal/swift-scarf-notes-89",
+   "title": "Swift Scarf Notes 89",
+   "type": "post"
+  },
+  {
+   "path": "/journal/frost-glove-care-70",
+   "title": "Frost Glove Care 70",
+   "type": "post"
+  },
+  {
+   "path": "/journal/coastal-scarf-story-55",
+   "title": "Coastal Scarf Story 55",
+   "type": "post"
+  },
+  {
+   "path": "/journal/light-clog-tips-88",
+   "title": "Light Clog Tips 88",
+   "type": "post"
+  },
+  {
+   "path": "/journal/harbor-bottle-tips-85",
+   "title": "Harbor Bottle Tips 85",
+   "type": "post"
+  },
+  {
+   "path": "/journal/cedar-belt-notes-72",
+   "title": "Cedar Belt Notes 72",
+   "type": "post"
+  },
+  {
+   "path": "/journal/bold-tote-review-75",
+   "title": "Bold Tote Review 75",
+   "type": "post"
+  },
+  {
+   "path": "/journal/frost-cap-story-50",
+   "title": "Frost Cap Story 50",
+   "type": "post"
+  },
+  {
+   "path": "/journal/bold-mule-tips-61",
+   "title": "Bold Mule Tips 61",
+   "type": "post"
+  },
+  {
+   "path": "/journal/heavy-scarf-notes-91",
+   "title": "Heavy Scarf Notes 91",
+   "type": "post"
+  },
+  {
+   "path": "/journal/classic-runner-notes-71",
+   "title": "Classic Runner Notes 71",
+   "type": "post"
+  },
+  {
+   "path": "/journal/frost-boot-review-75",
+   "title": "Frost Boot Review 75",
+   "type": "post"
+  },
+  {
+   "path": "/journal/river-runner-care-73",
+   "title": "River Runner Care 73",
+   "type": "post"
+  },
+  {
+   "path": "/journal/river-belt-review-83",
+   "title": "River Belt Review 83",
+   "type": "post"
+  },
+  {
+   "path": "/journal/cedar-walker-guide-50",
+   "title": "Cedar Walker Guide 50",
+   "type": "post"
+  },
+  {
+   "path": "/journal/maple-vest-guide-92",
+   "title": "Maple Vest Guide 92",
+   "type": "post"
+  },
+  {
+   "path": "/journal/light-runner-notes-78",
+   "title": "Light Runner Notes 78",
+   "type": "post"
+  },
+  {
+   "path": "/journal/cedar-walker-guide-45",
+   "title": "Cedar Walker Guide 45",
+   "type": "post"
+  },
+  {
+   "path": "/journal/swift-sock-tips-61",
+   "title": "Swift Sock Tips 61",
+   "type": "post"
+  },
+  {
+   "path": "/journal/swift-belt-story-91",
+   "title": "Swift Belt Story 91",
+   "type": "post"
+  },
+  {
+   "path": "/journal/ember-boot-review-55",
+   "title": "Ember Boot Review 55",
+   "type": "post"
+  },
+  {
+   "path": "/journal/frost-walker-guide-72",
+   "title": "Frost Walker Guide 72",
+   "type": "post"
+  },
+  {
+   "path": "/journal/maple-sandal-notes-50",
+   "title": "Maple Sandal Notes 50",
+   "type": "post"
+  },
+  {
+   "path": "/journal/ember-sneaker-notes-35",
+   "title": "Ember Sneaker Notes 35",
+   "type": "post"
+  },
+  {
+   "path": "/journal/quiet-jacket-notes-95",
+   "title": "Quiet Jacket Notes 95",
+   "type": "post"
+  },
+  {
+   "path": "/journal/light-sock-care-45",
+   "title": "Light Sock Care 45",
+   "type": "post"
+  },
+  {
+   "path": "/journal/alpine-tote-guide-70",
+   "title": "Alpine Tote Guide 70",
+   "type": "post"
+  },
+  {
+   "path": "/journal/alpine-sock-guide-12",
+   "title": "Alpine Sock Guide 12",
+   "type": "post"
+  },
+  {
+   "path": "/journal/ember-scarf-review-92",
+   "title": "Ember Scarf Review 92",
+   "type": "post"
+  },
+  {
+   "path": "/journal/river-loafer-care-30",
+   "title": "River Loafer Care 30",
+   "type": "post"
+  },
+  {
+   "path": "/journal/classic-belt-notes-59",
+   "title": "Classic Belt Notes 59",
+   "type": "post"
+  },
+  {
+   "path": "/journal/alpine-belt-story-88",
+   "title": "Alpine Belt Story 88",
+   "type": "post"
+  },
+  {
+   "path": "/journal/coastal-sandal-care-95",
+   "title": "Coastal Sandal Care 95",
+   "type": "post"
+  },
+  {
+   "path": "/journal/swift-bottle-review-60",
+   "title": "Swift Bottle Review 60",
+   "type": "post"
+  },
+  {
+   "path": "/journal/trail-clog-notes-73",
+   "title": "Trail Clog Notes 73",
+   "type": "post"
+  },
+  {
+   "path": "/journal/maple-sock-review-55",
+   "title": "Maple Sock Review 55",
+   "type": "post"
+  },
+  {
+   "path": "/journal/swift-runner-story-73",
+   "title": "Swift Runner Story 73",
+   "type": "post"
+  },
+  {
+   "path": "/journal/bold-sock-care-89",
+   "title": "Bold Sock Care 89",
+   "type": "post"
+  },
+  {
+   "path": "/journal/classic-sandal-tips-65",
+   "title": "Classic Sandal Tips 65",
+   "type": "post"
+  },
+  {
+   "path": "/journal/summit-jacket-notes-98",
+   "title": "Summit Jacket Notes 98",
+   "type": "post"
+  },
+  {
+   "path": "/journal/heavy-runner-care-44",
+   "title": "Heavy Runner Care 44",
+   "type": "post"
+  },
+  {
+   "path": "/journal/classic-scarf-notes-16",
+   "title": "Classic Scarf Notes 16",
+   "type": "post"
+  },
+  {
+   "path": "/journal/trail-cap-tips-84",
+   "title": "Trail Cap Tips 84",
+   "type": "post"
+  },
+  {
+   "path": "/journal/alpine-jacket-guide-52",
+   "title": "Alpine Jacket Guide 52",
+   "type": "post"
+  },
+  {
+   "path": "/journal/classic-belt-story-76",
+   "title": "Classic Belt Story 76",
+   "type": "post"
+  },
+  {
+   "path": "/journal/maple-loafer-guide-22",
+   "title": "Maple Loafer Guide 22",
+   "type": "post"
+  },
+  {
+   "path": "/journal/frost-walker-review-77",
+   "title": "Frost Walker Review 77",
+   "type": "post"
+  },
+  {
+   "path": "/journal/bold-cap-story-84",
+   "title": "Bold Cap Story 84",
+   "type": "post"
+  },
+  {
+   "path": "/journal/meadow-sock-review-51",
+   "title": "Meadow Sock Review 51",
+   "type": "post"
+  },
+  {
+   "path": "/journal/river-loafer-notes-16",
+   "title": "River Loafer Notes 16",
+   "type": "post"
+  },
+  {
+   "path": "/journal/meadow-cap-tips-91",
+   "title": "Meadow Cap Tips 91",
+   "type": "post"
+  },
+  {
+   "path": "/journal/frost-bottle-story-62",
+   "title": "Frost Bottle Story 62",
+   "type": "post"
+  },
+  {
+   "path": "/journal/bold-vest-guide-25",
+   "title": "Bold Vest Guide 25",
+   "type": "post"
+  },
+  {
+   "path": "/journal/harbor-bottle-review-97",
+   "title": "Harbor Bottle Review 97",
+   "type": "post"
+  },
+  {
+   "path": "/journal/harbor-mule-care-74",
+   "title": "Harbor Mule Care 74",
+   "type": "post"
+  },
+  {
+   "path": "/journal/coastal-clog-tips-63",
+   "title": "Coastal Clog Tips 63",
+   "type": "post"
+  },
+  {
+   "path": "/journal/trail-sneaker-guide-34",
+   "title": "Trail Sneaker Guide 34",
+   "type": "post"
+  },
+  {
+   "path": "/journal/heavy-walker-tips-29",
+   "title": "Heavy Walker Tips 29",
+   "type": "post"
+  },
+  {
+   "path": "/journal/heavy-mule-notes-84",
+   "title": "Heavy Mule Notes 84",
+   "type": "post"
+  },
+  {
+   "path": "/journal/summit-belt-care-15",
+   "title": "Summit Belt Care 15",
+   "type": "post"
+  },
+  {
+   "path": "/journal/swift-jacket-guide-65",
+   "title": "Swift Jacket Guide 65",
+   "type": "post"
+  },
+  {
+   "path": "/journal/classic-vest-story-42",
+   "title": "Classic Vest Story 42",
+   "type": "post"
+  },
+  {
+   "path": "/journal/swift-mule-guide-10",
+   "title": "Swift Mule Guide 10",
+   "type": "post"
+  },
+  {
+   "path": "/journal/coastal-jacket-care-88",
+   "title": "Coastal Jacket Care 88",
+   "type": "post"
+  },
+  {
+   "path": "/journal/cedar-sandal-review-73",
+   "title": "Cedar Sandal Review 73",
+   "type": "post"
+  },
+  {
+   "path": "/journal/bold-wallet-care-40",
+   "title": "Bold Wallet Care 40",
+   "type": "post"
+  },
+  {
+   "path": "/journal/harbor-walker-guide-82",
+   "title": "Harbor Walker Guide 82",
+   "type": "post"
+  },
+  {
+   "path": "/journal/light-sock-guide-83",
+   "title": "Light Sock Guide 83",
+   "type": "post"
+  },
+  {
+   "path": "/journal/maple-wallet-guide-59",
+   "title": "Maple Wallet Guide 59",
+   "type": "post"
+  },
+  {
+   "path": "/journal/urban-wallet-care-69",
+   "title": "Urban Wallet Care 69",
+   "type": "post"
+  },
+  {
+   "path": "/journal/classic-pack-story-72",
+   "title": "Classic Pack Story 72",
+   "type": "post"
+  },
+  {
+   "path": "/journal/summit-boot-notes-48",
+   "title": "Summit Boot Notes 48",
+   "type": "post"
+  },
+  {
+   "path": "/journal/trail-sock-care-75",
+   "title": "Trail Sock Care 75",
+   "type": "post"
+  },
+  {
+   "path": "/journal/harbor-wallet-story-42",
+   "title": "Harbor Wallet Story 42",
+   "type": "post"
+  },
+  {
+   "path": "/journal/swift-loafer-care-44",
+   "title": "Swift Loafer Care 44",
+   "type": "post"
+  },
+  {
+   "path": "/journal/cedar-pack-notes-94",
+   "title": "Cedar Pack Notes 94",
+   "type": "post"
+  },
+  {
+   "path": "/journal/harbor-pack-review-65",
+   "title": "Harbor Pack Review 65",
+   "type": "post"
+  },
+  {
+   "path": "/journal/summit-pack-tips-12",
+   "title": "Summit Pack Tips 12",
+   "type": "post"
+  },
+  {
+   "path": "/journal/harbor-cap-tips-21",
+   "title": "Harbor Cap Tips 21",
+   "type": "post"
+  },
+  {
+   "path": "/journal/cedar-vest-care-80",
+   "title": "Cedar Vest Care 80",
+   "type": "post"
+  },
+  {
+   "path": "/journal/cedar-wallet-care-74",
+   "title": "Cedar Wallet Care 74",
+   "type": "post"
+  },
+  {
+   "path": "/journal/river-loafer-care-39",
+   "title": "River Loafer Care 39",
+   "type": "post"
+  },
+  {
+   "path": "/journal/alpine-sock-care-87",
+   "title": "Alpine Sock Care 87",
+   "type": "post"
+  },
+  {
+   "path": "/journal/cedar-bottle-story-93",
+   "title": "Cedar Bottle Story 93",
+   "type": "post"
+  },
+  {
+   "path": "/journal/alpine-sock-tips-20",
+   "title": "Alpine Sock Tips 20",
+   "type": "post"
+  },
+  {
+   "path": "/journal/frost-clog-care-53",
+   "title": "Frost Clog Care 53",
+   "type": "post"
+  },
+  {
+   "path": "/journal/river-runner-review-54",
+   "title": "River Runner Review 54",
+   "type": "post"
+  },
+  {
+   "path": "/journal/harbor-belt-guide-88",
+   "title": "Harbor Belt Guide 88",
+   "type": "post"
+  },
+  {
+   "path": "/journal/river-sock-review-48",
+   "title": "River Sock Review 48",
+   "type": "post"
+  },
+  {
+   "path": "/journal/quiet-bottle-guide-73",
+   "title": "Quiet Bottle Guide 73",
+   "type": "post"
+  },
+  {
+   "path": "/journal/swift-pack-care-60",
+   "title": "Swift Pack Care 60",
+   "type": "post"
+  },
+  {
+   "path": "/journal/urban-clog-care-53",
+   "title": "Urban Clog Care 53",
+   "type": "post"
+  },
+  {
+   "path": "/journal/meadow-clog-review-42",
+   "title": "Meadow Clog Review 42",
+   "type": "post"
+  },
+  {
+   "path": "/journal/coastal-mule-review-79",
+   "title": "Coastal Mule Review 79",
+   "type": "post"
+  },
+  {
+   "path": "/journal/heavy-runner-story-84",
+   "title": "Heavy Runner Story 84",
+   "type": "post"
+  },
+  {
+   "path": "/journal/summit-sneaker-guide-45",
+   "title": "Summit Sneaker Guide 45",
+   "type": "post"
+  },
+  {
+   "path": "/journal/summit-sneaker-review-51",
+   "title": "Summit Sneaker Review 51",
+   "type": "post"
+  },
+  {
+   "path": "/journal/heavy-vest-care-72",
+   "title": "Heavy Vest Care 72",
+   "type": "post"
+  },
+  {
+   "path": "/journal/alpine-bottle-care-28",
+   "title": "Alpine Bottle Care 28",
+   "type": "post"
+  },
+  {
+   "path": "/journal/classic-walker-review-69",
+   "title": "Classic Walker Review 69",
+   "type": "post"
+  },
+  {
+   "path": "/journal/ember-mule-review-82",
+   "title": "Ember Mule Review 82",
+   "type": "post"
+  },
+  {
+   "path": "/journal/trail-cap-notes-65",
+   "title": "Trail Cap Notes 65",
+   "type": "post"
+  },
+  {
+   "path": "/journal/swift-loafer-guide-48",
+   "title": "Swift Loafer Guide 48",
+   "type": "post"
+  },
+  {
+   "path": "/journal/frost-tote-care-56",
+   "title": "Frost Tote Care 56",
+   "type": "post"
+  },
+  {
+   "path": "/journal/quiet-wallet-care-45",
+   "title": "Quiet Wallet Care 45",
+   "type": "post"
+  },
+  {
+   "path": "/journal/light-glove-tips-78",
+   "title": "Light Glove Tips 78",
+   "type": "post"
+  },
+  {
+   "path": "/journal/ember-runner-tips-57",
+   "title": "Ember Runner Tips 57",
+   "type": "post"
+  },
+  {
+   "path": "/journal/river-wallet-story-49",
+   "title": "River Wallet Story 49",
+   "type": "post"
+  },
+  {
+   "path": "/journal/bold-pack-story-13",
+   "title": "Bold Pack Story 13",
+   "type": "post"
+  },
+  {
+   "path": "/journal/classic-loafer-care-13",
+   "title": "Classic Loafer Care 13",
+   "type": "post"
+  },
+  {
+   "path": "/journal/quiet-belt-guide-72",
+   "title": "Quiet Belt Guide 72",
+   "type": "post"
+  },
+  {
+   "path": "/journal/swift-clog-guide-95",
+   "title": "Swift Clog Guide 95",
+   "type": "post"
+  },
+  {
+   "path": "/journal/alpine-scarf-story-89",
+   "title": "Alpine Scarf Story 89",
+   "type": "post"
+  },
+  {
+   "path": "/journal/meadow-scarf-notes-37",
+   "title": "Meadow Scarf Notes 37",
+   "type": "post"
+  },
+  {
+   "path": "/journal/maple-scarf-guide-66",
+   "title": "Maple Scarf Guide 66",
+   "type": "post"
+  },
+  {
+   "path": "/journal/alpine-sneaker-notes-38",
+   "title": "Alpine Sneaker Notes 38",
+   "type": "post"
+  },
+  {
+   "path": "/journal/frost-sock-tips-89",
+   "title": "Frost Sock Tips 89",
+   "type": "post"
+  },
+  {
+   "path": "/journal/summit-sandal-care-53",
+   "title": "Summit Sandal Care 53",
+   "type": "post"
+  },
+  {
+   "path": "/journal/cedar-bottle-story-33",
+   "title": "Cedar Bottle Story 33",
+   "type": "post"
+  },
+  {
+   "path": "/journal/heavy-vest-notes-87",
+   "title": "Heavy Vest Notes 87",
+   "type": "post"
+  },
+  {
+   "path": "/journal/meadow-pack-notes-38",
+   "title": "Meadow Pack Notes 38",
+   "type": "post"
+  },
+  {
+   "path": "/support/faq",
+   "title": "Faq",
+   "type": "support"
+  },
+  {
+   "path": "/support/contact-us",
+   "title": "Contact Us",
+   "type": "support"
+  },
+  {
+   "path": "/support/size-guide",
+   "title": "Size Guide",
+   "type": "support"
+  },
+  {
+   "path": "/support/care-guide",
+   "title": "Care Guide",
+   "type": "support"
+  },
+  {
+   "path": "/support/warranty",
+   "title": "Warranty",
+   "type": "support"
+  },
+  {
+   "path": "/support/privacy",
+   "title": "Privacy",
+   "type": "support"
+  },
+  {
+   "path": "/support/terms",
+   "title": "Terms",
+   "type": "support"
+  },
+  {
+   "path": "/support/careers",
+   "title": "Careers",
+   "type": "support"
+  },
+  {
+   "path": "/support/stores",
+   "title": "Stores",
+   "type": "support"
+  },
+  {
+   "path": "/support/press",
+   "title": "Press",
+   "type": "support"
+  },
+  {
+   "path": "/support/gift-help",
+   "title": "Gift Help",
+   "type": "support"
+  },
+  {
+   "path": "/support/payment-options",
+   "title": "Payment Options",
+   "type": "support"
+  },
+  {
+   "path": "/support/order-tracking",
+   "title": "Order Tracking",
+   "type": "support"
+  },
+  {
+   "path": "/support/cancellations",
+   "title": "Cancellations",
+   "type": "support"
+  },
+  {
+   "path": "/support/sustainability",
+   "title": "Sustainability",
+   "type": "support"
+  },
+  {
+   "path": "/support/accessibility",
+   "title": "Accessibility",
+   "type": "support"
+  },
+  {
+   "path": "/support/cookie-policy",
+   "title": "Cookie Policy",
+   "type": "support"
+  },
+  {
+   "path": "/support/student-discount",
+   "title": "Student Discount",
+   "type": "support"
+  },
+  {
+   "path": "/support/newsletter",
+   "title": "Newsletter",
+   "type": "support"
+  },
+  {
+   "path": "/support/repairs",
+   "title": "Repairs",
+   "type": "support"
+  },
+  {
+   "path": "/support/wholesale",
+   "title": "Wholesale",
+   "type": "support"
+  },
+  {
+   "path": "/support/affiliates",
+   "title": "Affiliates",
+   "type": "support"
+  },
+  {
+   "path": "/support/delivery",
+   "title": "Delivery",
+   "type": "support"
+  },
+  {
+   "path": "/support/returns",
+   "title": "Returns",
+   "type": "support"
+  },
+  {
+   "path": "/support/about",
+   "title": "About",
+   "type": "support"
+  },
+  {
+   "path": "/support/account",
+   "title": "Account",
+   "type": "support"
+  },
+  {
+   "path": "/support/find-a-store",
+   "title": "Find A Store",
+   "type": "support"
+  },
+  {
+   "path": "/support/business-orders",
+   "title": "Business Orders",
+   "type": "support"
+  },
+  {
+   "path": "/support/rewards",
+   "title": "Rewards",
+   "type": "support"
+  },
+  {
+   "path": "/support/gift-options",
+   "title": "Gift Options",
+   "type": "support"
+  }
+ ],
+ "notes_from_dev_team": {
+  "retired_journal_slugs": [
+   "maple-glove-guide-39",
+   "maple-walker-care-18",
+   "frost-clog-guide-22",
+   "summit-walker-tips-55",
+   "maple-mule-review-18",
+   "classic-bottle-guide-99",
+   "heavy-mule-notes-15",
+   "light-scarf-guide-69",
+   "alpine-sock-tips-12",
+   "meadow-sock-notes-10",
+   "bold-cap-notes-43",
+   "trail-runner-notes-49",
+   "harbor-clog-story-44",
+   "heavy-boot-story-22",
+   "maple-sneaker-story-49",
+   "frost-jacket-care-74",
+   "bold-bottle-review-56",
+   "ember-belt-review-66",
+   "ember-clog-tips-38",
+   "alpine-runner-notes-48"
+  ],
+  "retired_product_ids": [
+   1561,
+   1562,
+   1563,
+   1564,
+   1565,
+   1566,
+   1567,
+   1568,
+   1569,
+   1570,
+   1571,
+   1572,
+   1573,
+   1574,
+   1575,
+   1576,
+   1577,
+   1578,
+   1579,
+   1580,
+   1581,
+   1582,
+   1583,
+   1584,
+   1585,
+   1586,
+   1587,
+   1588,
+   1589,
+   1590,
+   1591,
+   1592,
+   1593,
+   1594,
+   1595,
+   1596,
+   1597,
+   1598,
+   1599,
+   1600
+  ],
+  "renamed_categories": {
+   "shoes-men": "mens-shoes",
+   "shoes-women": "womens-shoes",
+   "shoes-kids": "kids-shoes",
+   "trainers": "running"
+  },
+  "renamed_support_pages": {
+   "shipping-info": "delivery",
+   "returns-policy": "returns",
+   "about-us": "about",
+   "my-account-help": "account",
+   "store-locator": "find-a-store",
+   "bulk-orders": "business-orders",
+   "loyalty": "rewards",
+   "gift-wrap": "gift-options"
+  },
+  "old_url_shapes": {
+   "blog": "/blog/YYYY/MM/DD/<slug>.html",
+   "product": "/product?id=<number>",
+   "category": "/category/<name>",
+   "support": "/help/<name>.html",
+   "promo": "/promo/<campaign>-<year>"
+  }
+ }
+}
